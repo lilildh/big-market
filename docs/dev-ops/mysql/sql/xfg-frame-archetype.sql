@@ -106,3 +106,14 @@ BEGIN;
 INSERT INTO `employee_salary_adjust` VALUES (1, '10000001', '109089990198888811', 1000.00, 800.00, 200.00, '2023-07-14 16:55:53', '2023-07-14 16:55:53');
 INSERT INTO `employee_salary_adjust` VALUES (2, '10000001', '100908977676001', 100.00, 20.00, 80.00, '2023-07-14 21:57:39', '2023-07-14 21:57:39');
 COMMIT;
+
+CREATE TABLE `award` (
+                         `id` int unsigned NOT NULL AUTO_INCREMENT COMMENT '自增ID',
+                         `award_id` int NOT NULL COMMENT '奖品ID',
+                         `award_key` varchar(32) NOT NULL COMMENT '奖品对接标识 - 每一个都是一个对应的发奖策略',
+                         `award_config` varchar(32) NOT NULL COMMENT '奖品配置信息',
+                         `award_desc` varchar(128) NOT NULL COMMENT '奖品描述',
+                         `create_time` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP COMMENT '创建时间',
+                         `update_time` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP COMMENT '修改时间',
+                         PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
