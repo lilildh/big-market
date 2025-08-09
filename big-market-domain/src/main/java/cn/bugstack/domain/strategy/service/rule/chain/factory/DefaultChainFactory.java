@@ -1,0 +1,56 @@
+package cn.bugstack.domain.strategy.service.rule.chain.factory;
+
+import cn.bugstack.domain.strategy.model.entity.StrategyEntity;
+import cn.bugstack.domain.strategy.repository.IStrategyRepository;
+import cn.bugstack.domain.strategy.service.rule.chain.ILogicChain;
+import lombok.*;
+import org.springframework.stereotype.Service;
+
+import java.util.Map;
+
+@Service
+public class DefaultChainFactory {
+
+   private final Map<String, ILogicChain> logicChainGroup;
+
+   private final IStrategyRepository repository;
+
+   public DefaultChainFactory(Map<String, ILogicChain> logicChainGroup, IStrategyRepository repository) {
+       this.logicChainGroup = logicChainGroup;
+       this.repository = repository;
+   }
+   public ILogicChain openLogicChain(Long strategyId){
+       StrategyEntity strategy = repository.queryStrategyEntityByStrategyId(strategyId);
+       String[] ruleModels = strategy.ruleModels();
+       if (ruleModels == null || ruleModels.length == 0){
+           return logicChainGroup.get("default");
+       }
+       ILogicChain logicChain = logicChainGroup.get(ruleModels[0]);
+       ILogicChain current = logicChain;
+       for(int i = 1; i < ruleModels.length; i++){
+           ILogicChain Chain = logicChainGroup.get(ruleModels[i]);
+           current = current.appendNext(Chain);
+       }
+       current.appendNext(logicChainGroup.get("default"));
+       return logicChain;
+   }
+   @Data
+   @Builder
+   @AllArgsConstructor
+   @NoArgsConstructor
+   public static class StrategyAwardVO{
+       private Integer awardId;
+       private String logicModel;
+   }
+   @Getter
+   @AllArgsConstructor
+   public enum LogicModel {
+       RULE_WIGHT("rule_weight","权重规则"),
+       RULE_BLACKLIST("rule_blacklist","黑名单规则"),
+       RULE_DEFAULT("rule_default","默认抽奖"),
+       ;
+       private final String code;
+       private final String info;
+    }
+
+}

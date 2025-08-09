@@ -1,5 +1,6 @@
 package cn.bugstack.infrastructure.persistent.dao;
 
+import cn.bugstack.domain.strategy.model.valobj.StrategyAwardRuleModelVO;
 import cn.bugstack.infrastructure.persistent.po.Award;
 import cn.bugstack.infrastructure.persistent.po.StrategyAward;
 import lombok.Data;
@@ -11,4 +12,13 @@ import java.util.List;
 public interface IStrategyAwardDao {
 
     List<StrategyAward> queryStrategyAwardList();
+
+
+    List<StrategyAward> queryStrategyAwardListByStrategyId(Long strategyId);
+
+     String queryStrategyAwardRuleModel(StrategyAward strategyAward);
+
+    void updateStrategyAwardStock(StrategyAward strategyAward);
+
+    StrategyAward queryStrategyAward(StrategyAward strategyAward);
 }
