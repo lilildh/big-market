@@ -11,6 +11,8 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 public class RaffleAwardListRequestDTO {
 
-    private Long strategyId;
+    private Long activityId;
+
+    private String userId;
 
 }

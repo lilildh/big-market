@@ -26,6 +26,8 @@ public class StrategyAwardEntity {
     private Integer awardCountSurplus;
     /** 奖品中奖概率 */
     private BigDecimal awardRate;
+    /** 规则模型 */
+    private String ruleModels;
     /** 排序 */
     private Integer sort;
 

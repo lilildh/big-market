@@ -14,7 +14,12 @@ public interface IRaffleActivityAccountDayDao {
     @DBRouter
     RaffleActivityAccountDay queryActivityAccountDayByUserId(RaffleActivityAccountDay raffleActivityAccountDayReq);
 
+    @DBRouter
+    Integer queryRaffleActivityAccountDayPartakeCount(RaffleActivityAccountDay raffleActivityAccountDayReq);
+
     int updateActivityAccountDaySubtractionQuota(RaffleActivityAccountDay build);
 
     void insertActivityAccountDay(RaffleActivityAccountDay build);
+
+    void addAccountQuota(RaffleActivityAccountDay raffleActivityAccountDay);
 }

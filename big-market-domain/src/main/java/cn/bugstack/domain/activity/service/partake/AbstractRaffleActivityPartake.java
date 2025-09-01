@@ -48,7 +48,7 @@ public abstract class AbstractRaffleActivityPartake implements IRaffleActivityPa
             log.info("创建参与活动订单 userId:{} activityId:{} userRaffleOrderEntity:{}", userId, activityId, JSON.toJSONString(userRaffleOrderEntity));
             return userRaffleOrderEntity;
         }
-        // 3. 额度账户过滤&返回账户构建对象
+        // 3. 额度账户过滤&返回账户构建对象 判断用户是否有额度进行抽奖
         CreatePartakeOrderAggregate createPartakeOrderAggregate = this.doFilterAccount(userId, activityId, currentDate);
 
         // 4. 构建订单
@@ -61,6 +61,13 @@ public abstract class AbstractRaffleActivityPartake implements IRaffleActivityPa
         activityRepository.saveCreatePartakeOrderAggregate(createPartakeOrderAggregate);
 
         return userRaffleOrder;
+    }
+    @Override
+    public  UserRaffleOrderEntity createOrder(String userId, Long activityId){
+        PartakeRaffleActivityEntity partakeRaffleActivityEntity = new PartakeRaffleActivityEntity();
+        partakeRaffleActivityEntity.setUserId(userId);
+        partakeRaffleActivityEntity.setActivityId(activityId);
+        return createOrder(partakeRaffleActivityEntity);
     }
 
     protected abstract CreatePartakeOrderAggregate doFilterAccount(String userId, Long activityId, Date currentDate);

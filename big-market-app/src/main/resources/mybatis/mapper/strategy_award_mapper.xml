@@ -38,6 +38,7 @@
                award_rate,
                award_title,
                award_subtitle,
+               rule_models,
                sort
         from strategy_award
         where strategy_id = #{strategyId}
@@ -49,7 +50,7 @@
         FROM strategy_award
         WHERE strategy_id = #{strategyId} AND award_id = #{awardId}
     </select>
-    <select id="queryStrategyAward" resultType="cn.bugstack.infrastructure.persistent.po.StrategyAward"
+    <select id="queryStrategyAward" resultMap="dataMap"
             parameterType="cn.bugstack.infrastructure.persistent.po.StrategyAward">
         SELECT id,
                strategy_id,

@@ -1,5 +1,6 @@
 package cn.bugstack.domain.activity.service;
 
+import cn.bugstack.domain.activity.model.entity.ActivityAccountEntity;
 import cn.bugstack.domain.activity.model.entity.ActivityOrderEntity;
 import cn.bugstack.domain.activity.model.entity.ActivityShopCartEntity;
 import cn.bugstack.domain.activity.model.entity.SkuRechargeEntity;
@@ -11,15 +12,6 @@ import cn.bugstack.domain.activity.model.entity.SkuRechargeEntity;
  */
 public interface IRaffleActivityAccountQuotaService {
 
-
-    /**
-     * 以sku创建抽奖活动订单，获得参与抽奖资格（可消耗的次数）
-     *
-     * @param activityShopCartEntity 活动sku实体，通过sku领取活动。
-     * @return 活动参与记录实体
-     */
-    ActivityOrderEntity createRaffleActivityOrder(ActivityShopCartEntity activityShopCartEntity);
-
     /**
      * 创建 sku 账户充值订单，给用户增加抽奖次数
      * <p>
@@ -30,7 +22,15 @@ public interface IRaffleActivityAccountQuotaService {
      * @return 活动ID
      */
     String createOrder(SkuRechargeEntity skuRechargeEntity);
+    /**
+     * 查询活动账户 - 日，参与次数
+     *
+     * @param activityId 活动ID
+     * @param userId     用户ID
+     * @return 参与次数
+     */
+    Integer queryRaffleActivityAccountDayPartakeCount(Long activityId, String userId);
 
 
-
+    ActivityAccountEntity queryActivityAccountEntity(Long activityId, String userId);
 }

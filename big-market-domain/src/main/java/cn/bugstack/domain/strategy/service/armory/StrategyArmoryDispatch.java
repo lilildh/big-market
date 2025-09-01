@@ -1,5 +1,7 @@
 package cn.bugstack.domain.strategy.service.armory;
 
+import cn.bugstack.domain.activity.model.entity.ActivityEntity;
+import cn.bugstack.domain.activity.repository.IActivityRepository;
 import cn.bugstack.domain.strategy.model.entity.StrategyAwardEntity;
 import cn.bugstack.domain.strategy.model.entity.StrategyEntity;
 import cn.bugstack.domain.strategy.model.entity.StrategyRuleEntity;
@@ -22,23 +24,23 @@ import java.util.*;
 @Service
 public class StrategyArmoryDispatch implements IStrategyArmory, IStrategyDispatch{
     @Resource
-    private IStrategyRepository repository;
+    private IStrategyRepository strategyRepository;
     @Override
     public boolean assembleLotteryStrategy(Long strategyId) {
-        List<StrategyAwardEntity> strategyAwardEntities = repository.queryStrategyAwardList(strategyId);
+        List<StrategyAwardEntity> strategyAwardEntities = strategyRepository.queryStrategyAwardList(strategyId);
         // 2 缓存奖品库存【用于decr扣减库存使用】
        for (StrategyAwardEntity strategyAwardEntity : strategyAwardEntities){
            Integer awardId = strategyAwardEntity.getAwardId();
-           Integer awardCount = strategyAwardEntity.getAwardCount();
+           Integer awardCount = strategyAwardEntity.getAwardCountSurplus();
            cacheStrategyAwardCount(strategyId, awardId, awardCount);
        }
         // 3.1 默认装配配置【全量抽奖概率】
         assembleLotteryStrategy(String.valueOf(strategyId),strategyAwardEntities);
         // 权重策略配置 适用于 rule_weight 权重规则配置
-        StrategyEntity  strategyEntity= repository.queryStrategyEntityByStrategyId(strategyId);
+        StrategyEntity  strategyEntity= strategyRepository.queryStrategyEntityByStrategyId(strategyId);
         String ruleWeight = strategyEntity.getRuleWeight();
         if (ruleWeight == null) return true;
-        StrategyRuleEntity strategyRuleEntity = repository.queryStrategyRuleEntity(strategyId,ruleWeight);
+        StrategyRuleEntity strategyRuleEntity = strategyRepository.queryStrategyRuleEntity(strategyId,ruleWeight);
         if (strategyRuleEntity == null) {
             throw new AppException(ResponseCode.STRATEGY_RULE_WEIGHT_IS_NULL.getCode(), ResponseCode.STRATEGY_RULE_WEIGHT_IS_NULL.getInfo());
         }
@@ -53,9 +55,16 @@ public class StrategyArmoryDispatch implements IStrategyArmory, IStrategyDispatc
         return true;
     }
 
+    @Override
+    public boolean assembleLotteryStrategyByActivityId(Long activityId) {
+        Long strategyId = strategyRepository.queryStrategyIdByActivityId(activityId);
+        return assembleLotteryStrategy(strategyId);
+
+    }
+
     private void cacheStrategyAwardCount(Long strategyId, Integer awardId, Integer awardCount) {
         String cacheKey = Constants.RedisKey.STRATEGY_AWARD_COUNT_KEY + strategyId + Constants.UNDERLINE + awardId;
-        repository.cacheStrategyAwardCount(cacheKey, awardCount);
+        strategyRepository.cacheStrategyAwardCount(cacheKey, awardCount);
     }
 
     public void assembleLotteryStrategy(String key,List<StrategyAwardEntity> strategyAwardEntities){
@@ -64,7 +73,7 @@ public class StrategyArmoryDispatch implements IStrategyArmory, IStrategyDispatc
                 .map(StrategyAwardEntity::getAwardRate)
                 .min(BigDecimal::compareTo)
                 .orElse(BigDecimal.ZERO);
-        // 获取概率值总和
+        // 获取概率值总和 BigDecimal.ZERO - 初始值 BigDecimal::add - 累加器函数
         BigDecimal totalAwardRate = strategyAwardEntities.stream()
                 .map(StrategyAwardEntity::getAwardRate)
                 .reduce(BigDecimal.ZERO, BigDecimal::add);
@@ -88,24 +97,24 @@ public class StrategyArmoryDispatch implements IStrategyArmory, IStrategyDispatc
             shuffleStrategyAwardSearchRateTable.put(i, strategyAwardSearchRateTables.get(i));
         }
         // 存放到 Redis
-        repository.storeStrategyAwardSearchRateTable(key, shuffleStrategyAwardSearchRateTable.size(), shuffleStrategyAwardSearchRateTable);
+        strategyRepository.storeStrategyAwardSearchRateTable(key, shuffleStrategyAwardSearchRateTable.size(), shuffleStrategyAwardSearchRateTable);
     }
 
     @Override
     public Integer getRandomAwardId(Long strategyId) {
-        int rateRange = repository.getRateRange(String.valueOf(strategyId));
-        return repository.getStrategyAwardAssemble(String.valueOf(strategyId),new SecureRandom().nextInt(rateRange));
+        int rateRange = strategyRepository.getRateRange(String.valueOf(strategyId));
+        return strategyRepository.getStrategyAwardAssemble(String.valueOf(strategyId),new SecureRandom().nextInt(rateRange));
     }
     @Override
     public Integer getRandomAwardId(Long strategyId, String ruleWeightValue) {
         String key = String.valueOf(strategyId).concat("_").concat(ruleWeightValue);
-        int rateRange = repository.getRateRange(key);
-        return repository.getStrategyAwardAssemble(key,new SecureRandom().nextInt(rateRange));
+        int rateRange = strategyRepository.getRateRange(key);
+        return strategyRepository.getStrategyAwardAssemble(key,new SecureRandom().nextInt(rateRange));
     }
 
     @Override
-    public Boolean subtractionAwardStock(Long strategyId, Integer awardId) {
+    public Boolean subtractionAwardStock(Long strategyId, Integer awardId,Date endDateTime) {
         String cacheKey = Constants.RedisKey.STRATEGY_AWARD_COUNT_KEY + strategyId + Constants.UNDERLINE + awardId;
-        return repository.subtractionAwardStock(cacheKey);
+        return strategyRepository.subtractionAwardStock(cacheKey,endDateTime);
     }
 }

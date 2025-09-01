@@ -8,4 +8,6 @@ import java.util.List;
 public interface IRaffleAward {
 
     List<StrategyAwardEntity> queryRaffleStrategyAwarList(Long strategyId);
+
+    List<StrategyAwardEntity> queryRaffleStrategyAwardListByActivityId(Long activityId);
 }
