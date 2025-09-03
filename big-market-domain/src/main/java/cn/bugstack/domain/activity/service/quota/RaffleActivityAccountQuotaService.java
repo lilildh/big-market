@@ -86,6 +86,11 @@ public class RaffleActivityAccountQuotaService extends AbstractRaffleActivityAcc
 
     @Override
     public ActivityAccountEntity queryActivityAccountEntity(Long activityId, String userId) {
-        return activityRepository.queryActivityAccountByUserId(userId, activityId);
+        return activityRepository.queryActivityAccountEntity(userId, activityId);
+    }
+
+    @Override
+    public Integer queryRaffleActivityAccountPartakeCount(Long activityId, String userId) {
+        return activityRepository.queryRaffleActivityAccountPartakeCount(activityId, userId);
     }
 }

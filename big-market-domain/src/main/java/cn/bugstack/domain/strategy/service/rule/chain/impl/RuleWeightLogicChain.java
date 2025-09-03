@@ -24,7 +24,6 @@ public class RuleWeightLogicChain extends AbstractLogicChain {
     @Resource
     private IStrategyDispatch strategyDispatch;
 
-    public Long userScore = 0L;
     @Override
     public DefaultChainFactory.StrategyAwardVO logic(String userId, Long strategyId) {
         log.info("抽奖责任链-权重开始 userId: {} strategyId: {} ruleModel: {}", userId, strategyId, ruleModel());
@@ -32,11 +31,13 @@ public class RuleWeightLogicChain extends AbstractLogicChain {
         Map<Long, String> ruleValueMap = getAnalyticalValue(ruleValue);
         List<Long>  analyticalSortedKeys= ruleValueMap.keySet().stream().sorted().collect(Collectors.toList());
         Long nextValue = null;
+        Integer userScore = repository.queryActivityAccountTotalUseCount(userId, strategyId);
         for(Long score : analyticalSortedKeys){
             if (userScore >= score){
                 nextValue = score;
             }
         }
+        // 权重抽奖
         if (nextValue != null){
             Integer awardId = strategyDispatch.getRandomAwardId(strategyId, ruleValueMap.get(nextValue));
             log.info("抽奖责任链-权重接管 userId: {} strategyId: {} ruleModel: {} awardId: {}", userId, strategyId, ruleModel(), awardId);
@@ -44,6 +45,7 @@ public class RuleWeightLogicChain extends AbstractLogicChain {
                     .awardId(awardId)
                     .logicModel(ruleModel()).build();
         }
+        // 过滤其他责任链
         log.info("抽奖责任链-权重放行 userId: {} strategyId: {} ruleModel: {}", userId, strategyId, ruleModel());
         return next().logic(userId,strategyId);
 
@@ -51,7 +53,7 @@ public class RuleWeightLogicChain extends AbstractLogicChain {
 
     @Override
     protected String ruleModel() {
-        return DefaultChainFactory.LogicModel.RULE_WIGHT.getCode();
+        return DefaultChainFactory.LogicModel.RULE_WEIGHT.getCode();
     }
     private Map<Long, String> getAnalyticalValue(String ruleValue) {
         String[] ruleValueGroups = ruleValue.split(Constants.SPACE);

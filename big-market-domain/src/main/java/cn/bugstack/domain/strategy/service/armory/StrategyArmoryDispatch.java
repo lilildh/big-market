@@ -37,18 +37,23 @@ public class StrategyArmoryDispatch implements IStrategyArmory, IStrategyDispatc
         // 3.1 默认装配配置【全量抽奖概率】
         assembleLotteryStrategy(String.valueOf(strategyId),strategyAwardEntities);
         // 权重策略配置 适用于 rule_weight 权重规则配置
+            // 根据strategyId获取strategy表下的所有规则模型
         StrategyEntity  strategyEntity= strategyRepository.queryStrategyEntityByStrategyId(strategyId);
+            // 获取规则模型中的rule_weight
         String ruleWeight = strategyEntity.getRuleWeight();
         if (ruleWeight == null) return true;
-        StrategyRuleEntity strategyRuleEntity = strategyRepository.queryStrategyRuleEntity(strategyId,ruleWeight);
+        //  根据rule_weight 获取权重配置
+        StrategyRuleEntity strategyRuleEntity = strategyRepository.queryStrategyRule(strategyId,ruleWeight);
         if (strategyRuleEntity == null) {
             throw new AppException(ResponseCode.STRATEGY_RULE_WEIGHT_IS_NULL.getCode(), ResponseCode.STRATEGY_RULE_WEIGHT_IS_NULL.getInfo());
         }
+        // 权重配置
         Map<String, List<Integer>> ruleWeightMap = strategyRuleEntity.getRuleWeightValues();
         Set<String> keys = ruleWeightMap.keySet();
         for (String key : keys){
             List<Integer> ruleWeightValues = ruleWeightMap.get(key);
             List<StrategyAwardEntity> strategyAwardEntitiesClone = new ArrayList<>(strategyAwardEntities);
+            // 删除不符合的奖品
             strategyAwardEntitiesClone.removeIf(entity->!ruleWeightValues.contains(entity.getAwardId()));
             assembleLotteryStrategy(String.valueOf(strategyId).concat("_").concat(key), strategyAwardEntitiesClone);
         }

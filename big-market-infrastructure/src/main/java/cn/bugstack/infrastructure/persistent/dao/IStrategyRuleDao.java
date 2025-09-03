@@ -13,7 +13,7 @@ public interface IStrategyRuleDao {
 
     List<StrategyRule> queryStrategyRuleList();
 
-    StrategyRule queryStrategyRuleEntity(@Param("strategyId") Long strategyId, @Param("ruleWeight") String ruleWeight);
-
     String queryStrategyRuleValue(StrategyRule strategyRule);
+
+    StrategyRule queryStrategyRule(StrategyRule strategyRuleReq);
 }

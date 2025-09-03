@@ -19,7 +19,15 @@
         from strategy_rule
         limit 10
     </select>
-    <select id="queryStrategyRuleEntity"  resultMap="dataMap">
+    <select id="queryStrategyRuleValue" parameterType="cn.bugstack.infrastructure.persistent.po.StrategyRule" resultType="java.lang.String">
+        select rule_value from strategy_rule
+        where strategy_id = #{strategyId} and rule_model = #{ruleModel}
+        <if test="awardId != null">
+            and award_id = #{awardId}
+        </if>
+    </select>
+    <select id="queryStrategyRule" resultMap="dataMap"
+            parameterType="cn.bugstack.infrastructure.persistent.po.StrategyRule">
         SELECT strategy_id,
                award_id,
                rule_type,
@@ -28,14 +36,7 @@
                rule_desc
         from strategy_rule
         where strategy_id = #{strategyId}
-        and rule_model = #{ruleWeight}
-    </select>
-    <select id="queryStrategyRuleValue" parameterType="cn.bugstack.infrastructure.persistent.po.StrategyRule" resultType="java.lang.String">
-        select rule_value from strategy_rule
-        where strategy_id = #{strategyId} and rule_model = #{ruleModel}
-        <if test="awardId != null">
-            and award_id = #{awardId}
-        </if>
+          and rule_model = #{ruleWeight}
     </select>
 
 

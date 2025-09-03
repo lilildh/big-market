@@ -1,69 +1,40 @@
-25-08-15.10:45:06.570 [main            ] INFO  BehaviorRebateServiceTest - Starting BehaviorRebateServiceTest using Java 17.0.13 on Mac.lan with PID 45482 (started by lidonghai in /Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app)
-25-08-15.10:45:06.571 [main            ] INFO  BehaviorRebateServiceTest - The following 1 profile is active: "dev"
-25-08-15.10:45:06.953 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
-25-08-15.10:45:06.954 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
-25-08-15.10:45:06.969 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 9 ms. Found 0 Redis repository interfaces.
-25-08-15.10:45:07.329 [main            ] INFO  Version                - Redisson 3.23.4
-25-08-15.10:45:07.340 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
-25-08-15.10:45:07.415 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
-25-08-15.10:45:07.423 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
-25-08-15.10:45:08.230 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
-25-08-15.10:45:08.253 [main            ] INFO  CachingConnectionFactory - Attempting to connect to: [127.0.0.1:5672]
-25-08-15.10:45:08.273 [main            ] INFO  CachingConnectionFactory - Created new connection: rabbitConnectionFactory#36ecf9f6:0/SimpleConnection@3f0b5619 [delegate=amqp://admin@127.0.0.1:5672/, localPort= 51992]
-25-08-15.10:45:08.300 [main            ] INFO  BehaviorRebateServiceTest - Started BehaviorRebateServiceTest in 1.861 seconds (JVM running for 2.176)
-25-08-15.10:45:08.431 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
-25-08-15.10:45:08.525 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
-25-08-15.10:45:08.539 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
-25-08-15.10:45:08.555 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
-25-08-15.10:45:08.628 [main            ] INFO  EventPublisher         - 发送MQ消息 topic:send_rebate message:{"data":{"bizId":"xiaofuge_sku_20250815","rebateConfig":"9011","rebateDesc":"签到返利-sku额度","rebateType":"sku","userId":"xiaofuge"},"id":"99310950461","timestamp":1755225908538}
-25-08-15.10:45:08.635 [main            ] INFO  EventPublisher         - 发送MQ消息 topic:send_rebate message:{"data":{"bizId":"xiaofuge_integral_20250815","rebateConfig":"10","rebateDesc":"签到返利-积分","rebateType":"integral","userId":"xiaofuge"},"id":"52061936113","timestamp":1755225908538}
-25-08-15.10:45:08.640 [main            ] INFO  BehaviorRebateServiceTest - 请求参数：{"behaviorTypeVO":"SIGN","outBusinessNo":"20250815","userId":"xiaofuge"}
-25-08-15.10:45:08.642 [main            ] INFO  BehaviorRebateServiceTest - 测试结果：["470372813707","215379359742"]
-25-08-15.10:45:08.648 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
-25-08-15.10:45:08.649 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
-25-08-15.10:45:09.298 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
-25-08-15.10:45:09.299 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
-25-08-15.10:45:09.300 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
-25-08-15.10:45:09.301 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
-25-08-15.10:45:21.055 [main            ] INFO  BehaviorRebateServiceTest - Starting BehaviorRebateServiceTest using Java 17.0.13 on Mac.lan with PID 45506 (started by lidonghai in /Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app)
-25-08-15.10:45:21.056 [main            ] INFO  BehaviorRebateServiceTest - The following 1 profile is active: "dev"
-25-08-15.10:45:21.403 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
-25-08-15.10:45:21.404 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
-25-08-15.10:45:21.420 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
-25-08-15.10:45:21.775 [main            ] INFO  Version                - Redisson 3.23.4
-25-08-15.10:45:21.784 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
-25-08-15.10:45:21.842 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
-25-08-15.10:45:21.849 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
-25-08-15.10:45:22.623 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
-25-08-15.10:45:22.644 [main            ] INFO  CachingConnectionFactory - Attempting to connect to: [127.0.0.1:5672]
-25-08-15.10:45:22.663 [main            ] INFO  CachingConnectionFactory - Created new connection: rabbitConnectionFactory#7e8c58fd:0/SimpleConnection@702432cc [delegate=amqp://admin@127.0.0.1:5672/, localPort= 52061]
-25-08-15.10:45:22.692 [main            ] INFO  BehaviorRebateServiceTest - Started BehaviorRebateServiceTest in 1.781 seconds (JVM running for 2.057)
-25-08-15.10:45:22.823 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
-25-08-15.10:45:22.907 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
-25-08-15.10:45:22.921 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
-25-08-15.10:45:22.932 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
-25-08-15.10:45:22.952 [main            ] ERROR BehaviorRebateRepository - 写入返利记录，唯一索引冲突 userId: xiaofuge
-org.springframework.dao.DuplicateKeyException: 
-### Error updating database.  Cause: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry 'xiaofuge_sku_20250815' for key 'user_behavior_rebate_order_001.uq_biz_id'
+25-09-02.21:25:45.338 [main            ] INFO  RaffleActivityControllerTest - Starting RaffleActivityControllerTest using Java 17.0.13 on lidonghaideMacBook-Pro.local with PID 97859 (started by lidonghai in /Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app)
+25-09-02.21:25:45.338 [main            ] INFO  RaffleActivityControllerTest - The following 1 profile is active: "dev"
+25-09-02.21:25:45.707 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-09-02.21:25:45.708 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-09-02.21:25:45.723 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+25-09-02.21:25:46.075 [main            ] INFO  Version                - Redisson 3.23.4
+25-09-02.21:25:46.086 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+25-09-02.21:25:46.146 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:25:46.157 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:25:46.937 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-09-02.21:25:46.961 [main            ] INFO  CachingConnectionFactory - Attempting to connect to: [127.0.0.1:5672]
+25-09-02.21:25:46.977 [main            ] INFO  CachingConnectionFactory - Created new connection: rabbitConnectionFactory#731ab49b:0/SimpleConnection@1adec8d [delegate=amqp://admin@127.0.0.1:5672/, localPort= 59094]
+25-09-02.21:25:47.006 [main            ] INFO  RaffleActivityControllerTest - Started RaffleActivityControllerTest in 1.81 seconds (JVM running for 2.153)
+25-09-02.21:25:47.124 [main            ] INFO  RaffleActivityController - 查询用户是否完成日历签到返利开始 userId:xiaofuge
+25-09-02.21:25:47.131 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-02.21:25:47.218 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-02.21:25:47.245 [main            ] ERROR RaffleActivityController - 查询用户是否完成日历签到返利失败 userId:xiaofuge
+org.springframework.jdbc.BadSqlGrammarException: 
+### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: Table 'big_market.user_behavior_rebate_order_null' doesn't exist
 ### The error may exist in file [/Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app/target/classes/mybatis/mapper/user_behavior_rebate_order_mapper..xml]
-### The error may involve cn.bugstack.infrastructure.persistent.dao.IUserBehaviorRebateOrderDao.insert-Inline
+### The error may involve cn.bugstack.infrastructure.persistent.dao.IUserBehaviorRebateOrderDao.queryOrderByOutBusinessNo-Inline
 ### The error occurred while setting parameters
-### SQL: insert into user_behavior_rebate_order_001(             user_id, order_id, behavior_type, rebate_desc, rebate_type, rebate_config, biz_id, create_time, update_time         ) values(                     ?, ?, ?, ?, ?, ?, ?, now(), now()                 )
-### Cause: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry 'xiaofuge_sku_20250815' for key 'user_behavior_rebate_order_001.uq_biz_id'
-; Duplicate entry 'xiaofuge_sku_20250815' for key 'user_behavior_rebate_order_001.uq_biz_id'; nested exception is java.sql.SQLIntegrityConstraintViolationException: Duplicate entry 'xiaofuge_sku_20250815' for key 'user_behavior_rebate_order_001.uq_biz_id'
-	at org.springframework.jdbc.support.SQLErrorCodeSQLExceptionTranslator.doTranslate(SQLErrorCodeSQLExceptionTranslator.java:247)
+### SQL: select user_id, order_id, behavior_type, rebate_desc, rebate_type, rebate_config, out_business_no, biz_id         from user_behavior_rebate_order_null         where user_id = ? and out_business_no = ?
+### Cause: java.sql.SQLSyntaxErrorException: Table 'big_market.user_behavior_rebate_order_null' doesn't exist
+; bad SQL grammar []; nested exception is java.sql.SQLSyntaxErrorException: Table 'big_market.user_behavior_rebate_order_null' doesn't exist
+	at org.springframework.jdbc.support.SQLErrorCodeSQLExceptionTranslator.doTranslate(SQLErrorCodeSQLExceptionTranslator.java:239)
 	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:70)
 	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:91)
 	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:441)
-	at jdk.proxy2/jdk.proxy2.$Proxy112.insert(Unknown Source)
-	at org.mybatis.spring.SqlSessionTemplate.insert(SqlSessionTemplate.java:272)
-	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:62)
+	at jdk.proxy2/jdk.proxy2.$Proxy112.selectList(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.selectList(SqlSessionTemplate.java:224)
+	at org.apache.ibatis.binding.MapperMethod.executeForMany(MapperMethod.java:147)
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:80)
 	at org.apache.ibatis.binding.MapperProxy$PlainMethodInvoker.invoke(MapperProxy.java:152)
 	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:85)
-	at jdk.proxy2/jdk.proxy2.$Proxy149.insert(Unknown Source)
-	at cn.bugstack.infrastructure.persistent.repository.BehaviorRebateRepository.lambda$saveUserRebateRecord$0(BehaviorRebateRepository.java:78)
-	at org.springframework.transaction.support.TransactionTemplate.execute(TransactionTemplate.java:140)
-	at cn.bugstack.infrastructure.persistent.repository.BehaviorRebateRepository.saveUserRebateRecord(BehaviorRebateRepository.java:65)
+	at jdk.proxy2/jdk.proxy2.$Proxy142.queryOrderByOutBusinessNo(Unknown Source)
+	at cn.bugstack.infrastructure.persistent.repository.BehaviorRebateRepository.queryOrderByOutBusinessNo(BehaviorRebateRepository.java:124)
 	at cn.bugstack.infrastructure.persistent.repository.BehaviorRebateRepository$$FastClassBySpringCGLIB$$2af6d2e0.invoke(<generated>)
 	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218)
 	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.invokeJoinpoint(CglibAopProxy.java:793)
@@ -73,9 +44,10 @@ org.springframework.dao.DuplicateKeyException:
 	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
 	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
 	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:708)
-	at cn.bugstack.infrastructure.persistent.repository.BehaviorRebateRepository$$EnhancerBySpringCGLIB$$d0f12793.saveUserRebateRecord(<generated>)
-	at cn.bugstack.domain.rebate.service.BehaviorRebateService.createOrder(BehaviorRebateService.java:80)
-	at cn.bugstack.test.domain.rebate.BehaviorRebateServiceTest.test_createOrder(BehaviorRebateServiceTest.java:37)
+	at cn.bugstack.infrastructure.persistent.repository.BehaviorRebateRepository$$EnhancerBySpringCGLIB$$572a2550.queryOrderByOutBusinessNo(<generated>)
+	at cn.bugstack.domain.rebate.service.BehaviorRebateService.queryOrderByOutBusinessNo(BehaviorRebateService.java:88)
+	at cn.bugstack.trigger.http.RaffleActivityController.isCalendarSignRebate(RaffleActivityController.java:226)
+	at cn.bugstack.test.trigger.RaffleActivityControllerTest.test_isCalendarSignRebate(RaffleActivityControllerTest.java:58)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -109,162 +81,224 @@ org.springframework.dao.DuplicateKeyException:
 	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
 	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:232)
 	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
-Caused by: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry 'xiaofuge_sku_20250815' for key 'user_behavior_rebate_order_001.uq_biz_id'
-	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:117)
+Caused by: java.sql.SQLSyntaxErrorException: Table 'big_market.user_behavior_rebate_order_null' doesn't exist
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:120)
 	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:97)
 	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
 	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:953)
 	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:370)
 	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44)
 	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java)
-	at org.apache.ibatis.executor.statement.PreparedStatementHandler.update(PreparedStatementHandler.java:47)
-	at org.apache.ibatis.executor.statement.RoutingStatementHandler.update(RoutingStatementHandler.java:74)
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.query(PreparedStatementHandler.java:64)
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.query(RoutingStatementHandler.java:79)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
 	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:63)
-	at jdk.proxy2/jdk.proxy2.$Proxy220.update(Unknown Source)
-	at org.apache.ibatis.executor.SimpleExecutor.doUpdate(SimpleExecutor.java:50)
-	at org.apache.ibatis.executor.BaseExecutor.update(BaseExecutor.java:117)
-	at org.apache.ibatis.executor.CachingExecutor.update(CachingExecutor.java:76)
-	at org.apache.ibatis.session.defaults.DefaultSqlSession.update(DefaultSqlSession.java:197)
-	at org.apache.ibatis.session.defaults.DefaultSqlSession.insert(DefaultSqlSession.java:184)
+	at jdk.proxy2/jdk.proxy2.$Proxy220.query(Unknown Source)
+	at org.apache.ibatis.executor.SimpleExecutor.doQuery(SimpleExecutor.java:63)
+	at org.apache.ibatis.executor.BaseExecutor.queryFromDatabase(BaseExecutor.java:325)
+	at org.apache.ibatis.executor.BaseExecutor.query(BaseExecutor.java:156)
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:109)
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:89)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:147)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:140)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
 	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:427)
 	... 54 common frames omitted
-25-08-15.10:45:22.965 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
-25-08-15.10:45:22.966 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
-25-08-15.10:45:23.689 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
-25-08-15.10:45:23.692 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
-25-08-15.10:45:23.693 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
-25-08-15.10:45:23.693 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
-25-08-15.23:33:19.704 [main            ] INFO  BehaviorRebateServiceTest - Starting BehaviorRebateServiceTest using Java 17.0.13 on lidonghaideMacBook-Pro.local with PID 13665 (started by lidonghai in /Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app)
-25-08-15.23:33:19.704 [main            ] INFO  BehaviorRebateServiceTest - The following 1 profile is active: "dev"
-25-08-15.23:33:20.095 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
-25-08-15.23:33:20.096 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
-25-08-15.23:33:20.112 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
-25-08-15.23:33:20.478 [main            ] INFO  Version                - Redisson 3.23.4
-25-08-15.23:33:20.490 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
-25-08-15.23:33:20.557 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
-25-08-15.23:33:20.566 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
-25-08-15.23:33:21.344 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
-25-08-15.23:33:21.368 [main            ] INFO  CachingConnectionFactory - Attempting to connect to: [127.0.0.1:5672]
-25-08-15.23:33:21.387 [main            ] INFO  CachingConnectionFactory - Created new connection: rabbitConnectionFactory#4544ab46:0/SimpleConnection@467421cc [delegate=amqp://admin@127.0.0.1:5672/, localPort= 50673]
-25-08-15.23:33:21.422 [main            ] INFO  BehaviorRebateServiceTest - Started BehaviorRebateServiceTest in 1.854 seconds (JVM running for 2.183)
-25-08-15.23:33:21.555 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
-25-08-15.23:33:21.648 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
-25-08-15.23:33:21.661 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
-25-08-15.23:33:21.670 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
-25-08-15.23:33:21.737 [main            ] INFO  EventPublisher         - 发送MQ消息 topic:send_rebate message:{"data":{"bizId":"xiaofuge_sku_20250816","rebateConfig":"9011","rebateDesc":"签到返利-sku额度","rebateType":"sku","userId":"xiaofuge"},"id":"71616351106","timestamp":1755272001659}
-25-08-15.23:33:21.741 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  RebateMessageCustomer  - 监听用户行为返利消息 topic: send_rebate message: {"data":{"bizId":"xiaofuge_sku_20250816","rebateConfig":"9011","rebateDesc":"签到返利-sku额度","rebateType":"sku","userId":"xiaofuge"},"id":"71616351106","timestamp":1755272001659}
-25-08-15.23:33:21.745 [main            ] INFO  EventPublisher         - 发送MQ消息 topic:send_rebate message:{"data":{"bizId":"xiaofuge_integral_20250816","rebateConfig":"10","rebateDesc":"签到返利-积分","rebateType":"integral","userId":"xiaofuge"},"id":"90793842017","timestamp":1755272001660}
-25-08-15.23:33:21.748 [main            ] INFO  BehaviorRebateServiceTest - 请求参数：{"behaviorTypeVO":"SIGN","outBusinessNo":"20250816","userId":"xiaofuge"}
-25-08-15.23:33:21.750 [main            ] INFO  BehaviorRebateServiceTest - 测试结果：["215272285820","780685303382"]
-25-08-15.23:33:21.781 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  ActivityBaseActionChain - 活动责任链-基础信息【有效期、状态、库存(sku)】校验开始。sku:9011 activityId:100301
-25-08-15.23:33:21.781 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  ActivitySkuStockActionChain - 活动责任链-商品库存处理【校验&扣减】开始。
-25-08-15.23:33:21.785 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  ActivitySkuStockActionChain - 活动责任链-商品库存处理【有效期、状态、库存(sku)】成功。sku:9011 activityId:100301
-25-08-15.23:33:21.811 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  RebateMessageCustomer  - 监听用户行为返利消息 topic: send_rebate message: {"data":{"bizId":"xiaofuge_integral_20250816","rebateConfig":"10","rebateDesc":"签到返利-积分","rebateType":"integral","userId":"xiaofuge"},"id":"90793842017","timestamp":1755272001660}
-25-08-15.23:33:21.812 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  RebateMessageCustomer  - 监听用户行为返利消息 - 非sku奖励暂时不处理 topic: send_rebate message: {"data":{"bizId":"xiaofuge_integral_20250816","rebateConfig":"10","rebateDesc":"签到返利-积分","rebateType":"integral","userId":"xiaofuge"},"id":"90793842017","timestamp":1755272001660}
-25-08-15.23:33:25.019 [scheduling-1    ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
-25-08-15.23:33:25.033 [scheduling-1    ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
-25-08-15.23:33:25.037 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:33:25.039 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存 sku:9011,activityId:100301
-25-08-15.23:33:25.043 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:33:30.003 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:33:30.010 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:33:35.003 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:33:35.007 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:33:40.005 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:33:40.010 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:33:45.014 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:33:45.021 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:33:50.005 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:33:50.008 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:33:55.005 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:33:55.011 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:34:00.009 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:34:00.012 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:34:05.005 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:34:05.013 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:34:10.003 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:34:10.005 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:34:15.002 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:34:15.012 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:34:20.005 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:34:20.018 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:34:25.001 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:34:25.011 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:34:30.002 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:34:30.022 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:34:34.810 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:34:34.830 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:34:40.004 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:34:40.018 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:34:45.004 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:34:45.022 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:34:50.017 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:34:50.020 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:34:51.564 [Retail_HikariCP housekeeper] WARN  HikariPool             - Retail_HikariCP - Retrograde clock change detected (housekeeper delta=29s805ms), soft-evicting connections from pool.
-25-08-15.23:34:51.582 [Retail_HikariCP housekeeper] WARN  HikariPool             - Retail_HikariCP - Retrograde clock change detected (housekeeper delta=29s805ms), soft-evicting connections from pool.
-25-08-15.23:34:54.951 [Retail_HikariCP housekeeper] WARN  HikariPool             - Retail_HikariCP - Retrograde clock change detected (housekeeper delta=29s809ms), soft-evicting connections from pool.
-25-08-15.23:34:55.004 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:34:55.005 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:35:00.001 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:35:00.013 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:35:05.003 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:35:05.007 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:35:10.019 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:35:10.022 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:35:15.016 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:35:15.019 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:35:20.004 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:35:20.024 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:35:25.006 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:35:25.008 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:35:30.004 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:35:30.010 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:35:35.003 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:35:35.004 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:35:35.461 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
-25-08-15.23:35:35.461 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
-25-08-15.23:35:35.462 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
-25-08-15.23:35:35.692 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
-25-08-15.23:35:35.699 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
-25-08-15.23:35:36.085 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
-25-08-15.23:35:36.091 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
-25-08-15.23:35:36.092 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
-25-08-15.23:35:36.092 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
-25-08-15.23:35:37.341 [main            ] INFO  BehaviorRebateServiceTest - Starting BehaviorRebateServiceTest using Java 17.0.13 on lidonghaideMacBook-Pro.local with PID 13863 (started by lidonghai in /Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app)
-25-08-15.23:35:37.342 [main            ] INFO  BehaviorRebateServiceTest - The following 1 profile is active: "dev"
-25-08-15.23:35:37.693 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
-25-08-15.23:35:37.694 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
-25-08-15.23:35:37.710 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
-25-08-15.23:35:38.048 [main            ] INFO  Version                - Redisson 3.23.4
-25-08-15.23:35:38.058 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
-25-08-15.23:35:38.122 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
-25-08-15.23:35:38.132 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
-25-08-15.23:35:38.923 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
-25-08-15.23:35:38.946 [main            ] INFO  CachingConnectionFactory - Attempting to connect to: [127.0.0.1:5672]
-25-08-15.23:35:38.964 [main            ] INFO  CachingConnectionFactory - Created new connection: rabbitConnectionFactory#5d8fd077:0/SimpleConnection@202d1424 [delegate=amqp://admin@127.0.0.1:5672/, localPort= 50951]
-25-08-15.23:35:38.995 [main            ] INFO  BehaviorRebateServiceTest - Started BehaviorRebateServiceTest in 1.8 seconds (JVM running for 2.089)
-25-08-15.23:35:39.125 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
-25-08-15.23:35:39.204 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
-25-08-15.23:35:39.217 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
-25-08-15.23:35:39.232 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
-25-08-15.23:35:39.253 [main            ] ERROR BehaviorRebateRepository - 写入返利记录，唯一索引冲突 userId: xiaofuge
-org.springframework.dao.DuplicateKeyException: 
-### Error updating database.  Cause: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry 'xiaofuge_sku_20250816' for key 'user_behavior_rebate_order_001.uq_biz_id'
+25-09-02.21:25:47.294 [main            ] INFO  RaffleActivityControllerTest - 测试结果：{"code":"0001","data":false,"info":"未知失败"}
+25-09-02.21:25:47.300 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:25:47.301 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:25:47.302 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:25:48.006 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:25:48.006 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:25:48.007 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:25:48.009 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:25:48.009 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:25:48.009 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:27:20.668 [main            ] INFO  RaffleActivityControllerTest - Starting RaffleActivityControllerTest using Java 17.0.13 on lidonghaideMacBook-Pro.local with PID 97896 (started by lidonghai in /Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app)
+25-09-02.21:27:20.668 [main            ] INFO  RaffleActivityControllerTest - The following 1 profile is active: "dev"
+25-09-02.21:27:20.985 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-09-02.21:27:20.986 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-09-02.21:27:21.000 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 9 ms. Found 0 Redis repository interfaces.
+25-09-02.21:27:21.353 [main            ] INFO  Version                - Redisson 3.23.4
+25-09-02.21:27:21.363 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+25-09-02.21:27:21.425 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:27:21.432 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:27:22.176 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-09-02.21:27:22.196 [main            ] INFO  CachingConnectionFactory - Attempting to connect to: [127.0.0.1:5672]
+25-09-02.21:27:22.213 [main            ] INFO  CachingConnectionFactory - Created new connection: rabbitConnectionFactory#6fefc5ea:0/SimpleConnection@2267b0bb [delegate=amqp://admin@127.0.0.1:5672/, localPort= 59149]
+25-09-02.21:27:22.242 [main            ] INFO  RaffleActivityControllerTest - Started RaffleActivityControllerTest in 1.705 seconds (JVM running for 1.955)
+25-09-02.21:27:22.351 [main            ] INFO  RaffleActivityController - 日历签到返利开始 userId:xiaofuge
+25-09-02.21:27:22.362 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-02.21:27:22.442 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-02.21:27:22.455 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-02.21:27:22.468 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-02.21:27:22.489 [main            ] ERROR RaffleActivityController - 日历签到返利失败 userId:xiaofuge
+25-09-02.21:27:22.536 [main            ] INFO  RaffleActivityControllerTest - 测试结果：{"code":"0001","data":false,"info":"未知失败"}
+25-09-02.21:27:22.542 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:27:22.543 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:27:22.544 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:27:23.233 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:27:23.236 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:27:23.236 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:27:23.238 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:27:23.238 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:27:23.238 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:27:54.887 [main            ] INFO  RaffleActivityControllerTest - Starting RaffleActivityControllerTest using Java 17.0.13 on lidonghaideMacBook-Pro.local with PID 97915 (started by lidonghai in /Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app)
+25-09-02.21:27:54.888 [main            ] INFO  RaffleActivityControllerTest - The following 1 profile is active: "dev"
+25-09-02.21:27:55.216 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-09-02.21:27:55.217 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-09-02.21:27:55.230 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 9 ms. Found 0 Redis repository interfaces.
+25-09-02.21:27:55.581 [main            ] INFO  Version                - Redisson 3.23.4
+25-09-02.21:27:55.590 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+25-09-02.21:27:55.653 [redisson-netty-2-5] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:27:55.661 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:27:56.465 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-09-02.21:27:56.489 [main            ] INFO  CachingConnectionFactory - Attempting to connect to: [127.0.0.1:5672]
+25-09-02.21:27:56.505 [main            ] INFO  CachingConnectionFactory - Created new connection: rabbitConnectionFactory#50c2ef56:0/SimpleConnection@5e7ea81b [delegate=amqp://admin@127.0.0.1:5672/, localPort= 59196]
+25-09-02.21:27:56.532 [main            ] INFO  RaffleActivityControllerTest - Started RaffleActivityControllerTest in 1.795 seconds (JVM running for 2.135)
+25-09-02.21:27:59.416 [main            ] INFO  RaffleActivityController - 日历签到返利开始 userId:xiaofuge
+25-09-02.21:28:37.923 [scheduling-1    ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-02.21:28:37.957 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-02.21:28:38.019 [scheduling-1    ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-02.21:28:38.031 [scheduling-1    ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-02.21:28:38.045 [scheduling-1    ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-02.21:28:38.046 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-02.21:28:38.056 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-02.21:28:38.073 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-02.21:29:52.862 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-02.21:29:55.851 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-02.21:30:01.719 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-02.21:30:01.734 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-02.21:30:02.974 [Retail_HikariCP housekeeper] WARN  HikariPool             - Retail_HikariCP - Thread starvation or clock leap detected (housekeeper delta=1m22s846ms).
+25-09-02.21:30:02.974 [Retail_HikariCP housekeeper] WARN  HikariPool             - Retail_HikariCP - Thread starvation or clock leap detected (housekeeper delta=1m22s846ms).
+25-09-02.21:30:02.975 [Retail_HikariCP housekeeper] WARN  HikariPool             - Retail_HikariCP - Thread starvation or clock leap detected (housekeeper delta=1m22s846ms).
+25-09-02.21:30:12.427 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-02.21:30:14.143 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-02.21:30:17.674 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-02.21:30:30.881 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-02.21:30:34.508 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-02.21:30:38.539 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-02.21:30:42.455 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-02.21:30:43.008 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-02.21:30:47.237 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-02.21:30:51.595 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-02.21:30:58.456 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-02.21:31:41.052 [Retail_HikariCP housekeeper] WARN  HikariPool             - Retail_HikariCP - Thread starvation or clock leap detected (housekeeper delta=1m7s962ms).
+25-09-02.21:31:41.053 [Retail_HikariCP housekeeper] WARN  HikariPool             - Retail_HikariCP - Thread starvation or clock leap detected (housekeeper delta=1m7s962ms).
+25-09-02.21:31:41.053 [Retail_HikariCP housekeeper] WARN  HikariPool             - Retail_HikariCP - Thread starvation or clock leap detected (housekeeper delta=1m7s963ms).
+25-09-02.21:31:41.053 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-02.21:31:41.054 [main            ] ERROR RaffleActivityController - 日历签到返利失败 userId:xiaofuge
+25-09-02.21:31:41.059 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-02.21:31:41.122 [main            ] INFO  RaffleActivityControllerTest - 测试结果：{"code":"0001","data":false,"info":"未知失败"}
+25-09-02.21:31:41.130 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:31:41.131 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:31:41.132 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:31:42.063 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:31:42.063 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:31:42.063 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:31:42.066 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:31:42.066 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:31:42.066 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:32:38.094 [main            ] INFO  RaffleActivityControllerTest - Starting RaffleActivityControllerTest using Java 17.0.13 on lidonghaideMacBook-Pro.local with PID 98028 (started by lidonghai in /Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app)
+25-09-02.21:32:38.094 [main            ] INFO  RaffleActivityControllerTest - The following 1 profile is active: "dev"
+25-09-02.21:32:38.454 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-09-02.21:32:38.455 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-09-02.21:32:38.471 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+25-09-02.21:32:38.821 [main            ] INFO  Version                - Redisson 3.23.4
+25-09-02.21:32:38.831 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+25-09-02.21:32:38.889 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:32:38.898 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:32:39.648 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-09-02.21:32:39.670 [main            ] INFO  CachingConnectionFactory - Attempting to connect to: [127.0.0.1:5672]
+25-09-02.21:32:39.689 [main            ] INFO  CachingConnectionFactory - Created new connection: rabbitConnectionFactory#4efed0e0:0/SimpleConnection@41c83af0 [delegate=amqp://admin@127.0.0.1:5672/, localPort= 59319]
+25-09-02.21:32:39.725 [main            ] INFO  RaffleActivityControllerTest - Started RaffleActivityControllerTest in 1.756 seconds (JVM running for 2.116)
+25-09-02.21:32:39.844 [main            ] INFO  RaffleActivityController - 日历签到返利开始 userId:xiaofuge
+25-09-02.21:32:39.852 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-02.21:32:39.932 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-02.21:32:39.944 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-02.21:32:39.959 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-02.21:32:39.980 [main            ] ERROR RaffleActivityController - 日历签到返利失败 userId:xiaofuge
+25-09-02.21:32:40.008 [scheduling-1    ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-02.21:32:40.019 [scheduling-1    ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-02.21:32:40.021 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-02.21:32:40.028 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-02.21:32:40.029 [main            ] INFO  RaffleActivityControllerTest - 测试结果：{"code":"0001","data":false,"info":"未知失败"}
+25-09-02.21:32:40.035 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:32:40.035 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:32:40.036 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:32:40.720 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:32:40.722 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:32:40.723 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:32:40.725 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:32:40.726 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:32:40.726 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:34:10.678 [main            ] INFO  RaffleActivityControllerTest - Starting RaffleActivityControllerTest using Java 17.0.13 on lidonghaideMacBook-Pro.local with PID 98095 (started by lidonghai in /Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app)
+25-09-02.21:34:10.678 [main            ] INFO  RaffleActivityControllerTest - The following 1 profile is active: "dev"
+25-09-02.21:34:11.051 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-09-02.21:34:11.052 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-09-02.21:34:11.066 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 9 ms. Found 0 Redis repository interfaces.
+25-09-02.21:34:11.434 [main            ] INFO  Version                - Redisson 3.23.4
+25-09-02.21:34:11.444 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+25-09-02.21:34:11.509 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:34:11.516 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:34:12.356 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-09-02.21:34:12.384 [main            ] INFO  CachingConnectionFactory - Attempting to connect to: [127.0.0.1:5672]
+25-09-02.21:34:12.401 [main            ] INFO  CachingConnectionFactory - Created new connection: rabbitConnectionFactory#50c2ef56:0/SimpleConnection@5e7ea81b [delegate=amqp://admin@127.0.0.1:5672/, localPort= 59536]
+25-09-02.21:34:12.427 [main            ] INFO  RaffleActivityControllerTest - Started RaffleActivityControllerTest in 1.899 seconds (JVM running for 2.275)
+25-09-02.21:35:06.281 [main            ] INFO  RaffleActivityController - 日历签到返利开始 userId:xiaofuge
+25-09-02.21:35:06.298 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-02.21:35:06.298 [scheduling-1    ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-02.21:35:06.401 [scheduling-1    ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-02.21:35:06.401 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-02.21:35:06.413 [scheduling-1    ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-02.21:35:06.427 [scheduling-1    ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-02.21:35:06.428 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-02.21:35:06.439 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-02.21:35:06.442 [main            ] ERROR RaffleActivityController - 日历签到返利失败 userId:xiaofuge
+25-09-02.21:35:06.499 [main            ] INFO  RaffleActivityControllerTest - 测试结果：{"code":"0001","data":false,"info":"未知失败"}
+25-09-02.21:35:06.507 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:35:06.508 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:35:06.508 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:35:07.288 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:35:07.288 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:35:07.288 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:35:07.290 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:35:07.290 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:35:07.290 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:37:50.064 [main            ] INFO  RaffleActivityControllerTest - Starting RaffleActivityControllerTest using Java 17.0.13 on lidonghaideMacBook-Pro.local with PID 98247 (started by lidonghai in /Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app)
+25-09-02.21:37:50.064 [main            ] INFO  RaffleActivityControllerTest - The following 1 profile is active: "dev"
+25-09-02.21:37:50.436 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-09-02.21:37:50.437 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-09-02.21:37:50.454 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 11 ms. Found 0 Redis repository interfaces.
+25-09-02.21:37:50.798 [main            ] INFO  Version                - Redisson 3.23.4
+25-09-02.21:37:50.809 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+25-09-02.21:37:50.867 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:37:50.875 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:37:51.610 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-09-02.21:37:51.632 [main            ] INFO  CachingConnectionFactory - Attempting to connect to: [127.0.0.1:5672]
+25-09-02.21:37:51.650 [main            ] INFO  CachingConnectionFactory - Created new connection: rabbitConnectionFactory#5d8fd077:0/SimpleConnection@4629dde5 [delegate=amqp://admin@127.0.0.1:5672/, localPort= 59656]
+25-09-02.21:37:51.681 [main            ] INFO  RaffleActivityControllerTest - Started RaffleActivityControllerTest in 1.754 seconds (JVM running for 2.047)
+25-09-02.21:37:51.801 [main            ] INFO  RaffleActivityController - 日历签到返利开始 userId:xiaofuge
+25-09-02.21:37:51.810 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-02.21:37:51.887 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-02.21:37:51.900 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-02.21:37:51.909 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-02.21:37:51.927 [main            ] ERROR BehaviorRebateRepository - 写入返利记录，写入数据库失败 userId: xiaofuge
+org.springframework.jdbc.BadSqlGrammarException: 
+### Error updating database.  Cause: java.sql.SQLSyntaxErrorException: Unknown column 'out_business_no' in 'field list'
 ### The error may exist in file [/Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app/target/classes/mybatis/mapper/user_behavior_rebate_order_mapper..xml]
 ### The error may involve cn.bugstack.infrastructure.persistent.dao.IUserBehaviorRebateOrderDao.insert-Inline
 ### The error occurred while setting parameters
-### SQL: insert into user_behavior_rebate_order_001(             user_id, order_id, behavior_type, rebate_desc, rebate_type, rebate_config, biz_id, create_time, update_time         ) values(                     ?, ?, ?, ?, ?, ?, ?, now(), now()                 )
-### Cause: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry 'xiaofuge_sku_20250816' for key 'user_behavior_rebate_order_001.uq_biz_id'
-; Duplicate entry 'xiaofuge_sku_20250816' for key 'user_behavior_rebate_order_001.uq_biz_id'; nested exception is java.sql.SQLIntegrityConstraintViolationException: Duplicate entry 'xiaofuge_sku_20250816' for key 'user_behavior_rebate_order_001.uq_biz_id'
-	at org.springframework.jdbc.support.SQLErrorCodeSQLExceptionTranslator.doTranslate(SQLErrorCodeSQLExceptionTranslator.java:247)
+### SQL: insert into user_behavior_rebate_order_001(             user_id, order_id, behavior_type, rebate_desc, rebate_type, rebate_config,out_business_no, biz_id, create_time, update_time         ) values(                     ?, ?, ?, ?, ?, ?, ?,?, now(), now()                 )
+### Cause: java.sql.SQLSyntaxErrorException: Unknown column 'out_business_no' in 'field list'
+; bad SQL grammar []; nested exception is java.sql.SQLSyntaxErrorException: Unknown column 'out_business_no' in 'field list'
+	at org.springframework.jdbc.support.SQLErrorCodeSQLExceptionTranslator.doTranslate(SQLErrorCodeSQLExceptionTranslator.java:239)
 	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:70)
 	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:91)
 	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:441)
@@ -274,7 +308,7 @@ org.springframework.dao.DuplicateKeyException:
 	at org.apache.ibatis.binding.MapperProxy$PlainMethodInvoker.invoke(MapperProxy.java:152)
 	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:85)
 	at jdk.proxy2/jdk.proxy2.$Proxy142.insert(Unknown Source)
-	at cn.bugstack.infrastructure.persistent.repository.BehaviorRebateRepository.lambda$saveUserRebateRecord$0(BehaviorRebateRepository.java:78)
+	at cn.bugstack.infrastructure.persistent.repository.BehaviorRebateRepository.lambda$saveUserRebateRecord$0(BehaviorRebateRepository.java:79)
 	at org.springframework.transaction.support.TransactionTemplate.execute(TransactionTemplate.java:140)
 	at cn.bugstack.infrastructure.persistent.repository.BehaviorRebateRepository.saveUserRebateRecord(BehaviorRebateRepository.java:65)
 	at cn.bugstack.infrastructure.persistent.repository.BehaviorRebateRepository$$FastClassBySpringCGLIB$$2af6d2e0.invoke(<generated>)
@@ -286,9 +320,10 @@ org.springframework.dao.DuplicateKeyException:
 	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
 	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
 	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:708)
-	at cn.bugstack.infrastructure.persistent.repository.BehaviorRebateRepository$$EnhancerBySpringCGLIB$$93a4c840.saveUserRebateRecord(<generated>)
-	at cn.bugstack.domain.rebate.service.BehaviorRebateService.createOrder(BehaviorRebateService.java:80)
-	at cn.bugstack.test.domain.rebate.BehaviorRebateServiceTest.test_createOrder(BehaviorRebateServiceTest.java:38)
+	at cn.bugstack.infrastructure.persistent.repository.BehaviorRebateRepository$$EnhancerBySpringCGLIB$$7011b27.saveUserRebateRecord(<generated>)
+	at cn.bugstack.domain.rebate.service.BehaviorRebateService.createOrder(BehaviorRebateService.java:81)
+	at cn.bugstack.trigger.http.RaffleActivityController.calendarSignRebate(RaffleActivityController.java:191)
+	at cn.bugstack.test.trigger.RaffleActivityControllerTest.test_calendarSignRebate(RaffleActivityControllerTest.java:52)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -322,8 +357,8 @@ org.springframework.dao.DuplicateKeyException:
 	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
 	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:232)
 	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
-Caused by: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry 'xiaofuge_sku_20250816' for key 'user_behavior_rebate_order_001.uq_biz_id'
-	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:117)
+Caused by: java.sql.SQLSyntaxErrorException: Unknown column 'out_business_no' in 'field list'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:120)
 	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:97)
 	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
 	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:953)
@@ -348,136 +383,412 @@ Caused by: java.sql.SQLIntegrityConstraintViolationException: Duplicate entry 'x
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
 	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:427)
+	... 55 common frames omitted
+25-09-02.21:37:51.931 [main            ] ERROR RaffleActivityController - 日历签到返利异常 userId:xiaofuge 
+cn.bugstack.types.exception.AppException: null
+	at cn.bugstack.infrastructure.persistent.repository.BehaviorRebateRepository.lambda$saveUserRebateRecord$0(BehaviorRebateRepository.java:98)
+	at org.springframework.transaction.support.TransactionTemplate.execute(TransactionTemplate.java:140)
+	at cn.bugstack.infrastructure.persistent.repository.BehaviorRebateRepository.saveUserRebateRecord(BehaviorRebateRepository.java:65)
+	at cn.bugstack.infrastructure.persistent.repository.BehaviorRebateRepository$$FastClassBySpringCGLIB$$2af6d2e0.invoke(<generated>)
+	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.invokeJoinpoint(CglibAopProxy.java:793)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:137)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:708)
+	at cn.bugstack.infrastructure.persistent.repository.BehaviorRebateRepository$$EnhancerBySpringCGLIB$$7011b27.saveUserRebateRecord(<generated>)
+	at cn.bugstack.domain.rebate.service.BehaviorRebateService.createOrder(BehaviorRebateService.java:81)
+	at cn.bugstack.trigger.http.RaffleActivityController.calendarSignRebate(RaffleActivityController.java:191)
+	at cn.bugstack.test.trigger.RaffleActivityControllerTest.test_calendarSignRebate(RaffleActivityControllerTest.java:52)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.springframework.test.context.junit4.statements.RunBeforeTestExecutionCallbacks.evaluate(RunBeforeTestExecutionCallbacks.java:74)
+	at org.springframework.test.context.junit4.statements.RunAfterTestExecutionCallbacks.evaluate(RunAfterTestExecutionCallbacks.java:84)
+	at org.springframework.test.context.junit4.statements.RunBeforeTestMethodCallbacks.evaluate(RunBeforeTestMethodCallbacks.java:75)
+	at org.springframework.test.context.junit4.statements.RunAfterTestMethodCallbacks.evaluate(RunAfterTestMethodCallbacks.java:86)
+	at org.springframework.test.context.junit4.statements.SpringRepeat.evaluate(SpringRepeat.java:84)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.runChild(SpringJUnit4ClassRunner.java:251)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.runChild(SpringJUnit4ClassRunner.java:97)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.springframework.test.context.junit4.statements.RunBeforeTestClassCallbacks.evaluate(RunBeforeTestClassCallbacks.java:61)
+	at org.springframework.test.context.junit4.statements.RunAfterTestClassCallbacks.evaluate(RunAfterTestClassCallbacks.java:70)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.run(SpringJUnit4ClassRunner.java:190)
+	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+	at com.intellij.junit4.JUnit4IdeaTestRunner.startRunnerWithArgs(JUnit4IdeaTestRunner.java:69)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:232)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
+Caused by: org.springframework.jdbc.BadSqlGrammarException: 
+### Error updating database.  Cause: java.sql.SQLSyntaxErrorException: Unknown column 'out_business_no' in 'field list'
+### The error may exist in file [/Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app/target/classes/mybatis/mapper/user_behavior_rebate_order_mapper..xml]
+### The error may involve cn.bugstack.infrastructure.persistent.dao.IUserBehaviorRebateOrderDao.insert-Inline
+### The error occurred while setting parameters
+### SQL: insert into user_behavior_rebate_order_001(             user_id, order_id, behavior_type, rebate_desc, rebate_type, rebate_config,out_business_no, biz_id, create_time, update_time         ) values(                     ?, ?, ?, ?, ?, ?, ?,?, now(), now()                 )
+### Cause: java.sql.SQLSyntaxErrorException: Unknown column 'out_business_no' in 'field list'
+; bad SQL grammar []; nested exception is java.sql.SQLSyntaxErrorException: Unknown column 'out_business_no' in 'field list'
+	at org.springframework.jdbc.support.SQLErrorCodeSQLExceptionTranslator.doTranslate(SQLErrorCodeSQLExceptionTranslator.java:239)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:70)
+	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:91)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:441)
+	at jdk.proxy2/jdk.proxy2.$Proxy112.insert(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.insert(SqlSessionTemplate.java:272)
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:62)
+	at org.apache.ibatis.binding.MapperProxy$PlainMethodInvoker.invoke(MapperProxy.java:152)
+	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:85)
+	at jdk.proxy2/jdk.proxy2.$Proxy142.insert(Unknown Source)
+	at cn.bugstack.infrastructure.persistent.repository.BehaviorRebateRepository.lambda$saveUserRebateRecord$0(BehaviorRebateRepository.java:79)
+	... 48 common frames omitted
+Caused by: java.sql.SQLSyntaxErrorException: Unknown column 'out_business_no' in 'field list'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:120)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:97)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:953)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:370)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java)
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.update(PreparedStatementHandler.java:47)
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.update(RoutingStatementHandler.java:74)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:63)
+	at jdk.proxy2/jdk.proxy2.$Proxy220.update(Unknown Source)
+	at org.apache.ibatis.executor.SimpleExecutor.doUpdate(SimpleExecutor.java:50)
+	at org.apache.ibatis.executor.BaseExecutor.update(BaseExecutor.java:117)
+	at org.apache.ibatis.executor.CachingExecutor.update(CachingExecutor.java:76)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.update(DefaultSqlSession.java:197)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.insert(DefaultSqlSession.java:184)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:427)
+	... 55 common frames omitted
+25-09-02.21:37:51.980 [main            ] INFO  RaffleActivityControllerTest - 测试结果：{"code":"0001"}
+25-09-02.21:37:51.986 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:37:51.986 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:37:51.987 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:37:52.674 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:37:52.678 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:37:52.681 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:37:52.683 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:37:52.683 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:37:52.683 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:40:01.192 [main            ] INFO  RaffleActivityControllerTest - Starting RaffleActivityControllerTest using Java 17.0.13 on lidonghaideMacBook-Pro.local with PID 98326 (started by lidonghai in /Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app)
+25-09-02.21:40:01.192 [main            ] INFO  RaffleActivityControllerTest - The following 1 profile is active: "dev"
+25-09-02.21:40:01.554 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-09-02.21:40:01.555 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-09-02.21:40:01.570 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+25-09-02.21:40:01.904 [main            ] INFO  Version                - Redisson 3.23.4
+25-09-02.21:40:01.915 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+25-09-02.21:40:01.974 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:40:01.982 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:40:02.741 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-09-02.21:40:02.765 [main            ] INFO  CachingConnectionFactory - Attempting to connect to: [127.0.0.1:5672]
+25-09-02.21:40:02.782 [main            ] INFO  CachingConnectionFactory - Created new connection: rabbitConnectionFactory#6dd2e453:0/SimpleConnection@56f19f36 [delegate=amqp://admin@127.0.0.1:5672/, localPort= 59799]
+25-09-02.21:40:02.816 [main            ] INFO  RaffleActivityControllerTest - Started RaffleActivityControllerTest in 1.749 seconds (JVM running for 2.089)
+25-09-02.21:40:02.933 [main            ] INFO  RaffleActivityController - 日历签到返利开始 userId:xiaofuge
+25-09-02.21:40:02.941 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-02.21:40:03.022 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-02.21:40:03.035 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-02.21:40:03.049 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-02.21:40:03.113 [main            ] INFO  EventPublisher         - 发送MQ消息 topic:send_rebate message:{"data":{"bizId":"xiaofuge_sku_20250902","rebateConfig":"9011","rebateDesc":"签到返利-sku额度","rebateType":"sku","userId":"xiaofuge"},"id":"34541911127","timestamp":1756820403033}
+25-09-02.21:40:03.117 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  RebateMessageCustomer  - 监听用户行为返利消息 topic: send_rebate message: {"data":{"bizId":"xiaofuge_sku_20250902","rebateConfig":"9011","rebateDesc":"签到返利-sku额度","rebateType":"sku","userId":"xiaofuge"},"id":"34541911127","timestamp":1756820403033}
+25-09-02.21:40:03.120 [main            ] INFO  EventPublisher         - 发送MQ消息 topic:send_rebate message:{"data":{"bizId":"xiaofuge_integral_20250902","rebateConfig":"10","rebateDesc":"签到返利-积分","rebateType":"integral","userId":"xiaofuge"},"id":"49886325719","timestamp":1756820403034}
+25-09-02.21:40:03.122 [main            ] INFO  RaffleActivityController - 日历签到返利完成 userId:xiaofuge orderIds: ["176318744618","509903540604"]
+25-09-02.21:40:03.126 [main            ] INFO  RaffleActivityControllerTest - 测试结果：{"code":"0000","data":true,"info":"成功"}
+25-09-02.21:40:03.132 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:40:03.132 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:40:03.133 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:40:03.156 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  ActivityBaseActionChain - 活动责任链-基础信息【有效期、状态、库存(sku)】校验开始。sku:9011 activityId:100301
+25-09-02.21:40:03.157 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  ActivitySkuStockActionChain - 活动责任链-商品库存处理【校验&扣减】开始。
+25-09-02.21:40:03.161 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  ActivitySkuStockActionChain - 活动责任链-商品库存处理【有效期、状态、库存(sku)】成功。sku:9011 activityId:100301
+25-09-02.21:40:03.183 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:40:03.808 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:40:03.814 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:40:03.817 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:40:03.818 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:40:03.818 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:40:18.467 [main            ] INFO  RaffleActivityControllerTest - Starting RaffleActivityControllerTest using Java 17.0.13 on lidonghaideMacBook-Pro.local with PID 98347 (started by lidonghai in /Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app)
+25-09-02.21:40:18.468 [main            ] INFO  RaffleActivityControllerTest - The following 1 profile is active: "dev"
+25-09-02.21:40:18.803 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-09-02.21:40:18.804 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-09-02.21:40:18.819 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+25-09-02.21:40:19.147 [main            ] INFO  Version                - Redisson 3.23.4
+25-09-02.21:40:19.156 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+25-09-02.21:40:19.214 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:40:19.221 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:40:19.975 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-09-02.21:40:19.997 [main            ] INFO  CachingConnectionFactory - Attempting to connect to: [127.0.0.1:5672]
+25-09-02.21:40:20.012 [main            ] INFO  CachingConnectionFactory - Created new connection: rabbitConnectionFactory#3580134d:0/SimpleConnection@70d16858 [delegate=amqp://admin@127.0.0.1:5672/, localPort= 59864]
+25-09-02.21:40:20.031 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  RebateMessageCustomer  - 监听用户行为返利消息 topic: send_rebate message: {"data":{"bizId":"xiaofuge_integral_20250902","rebateConfig":"10","rebateDesc":"签到返利-积分","rebateType":"integral","userId":"xiaofuge"},"id":"49886325719","timestamp":1756820403034}
+25-09-02.21:40:20.037 [main            ] INFO  RaffleActivityControllerTest - Started RaffleActivityControllerTest in 1.703 seconds (JVM running for 1.985)
+25-09-02.21:40:20.089 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  RebateMessageCustomer  - 监听用户行为返利消息 - 非sku奖励暂时不处理 topic: send_rebate message: {"data":{"bizId":"xiaofuge_integral_20250902","rebateConfig":"10","rebateDesc":"签到返利-积分","rebateType":"integral","userId":"xiaofuge"},"id":"49886325719","timestamp":1756820403034}
+25-09-02.21:40:20.158 [main            ] INFO  RaffleActivityController - 查询用户是否完成日历签到返利开始 userId:xiaofuge
+25-09-02.21:40:20.165 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-02.21:40:20.239 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-02.21:40:20.267 [main            ] ERROR RaffleActivityController - 查询用户是否完成日历签到返利失败 userId:xiaofuge
+org.springframework.jdbc.BadSqlGrammarException: 
+### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: Table 'big_market.user_behavior_rebate_order_null' doesn't exist
+### The error may exist in file [/Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app/target/classes/mybatis/mapper/user_behavior_rebate_order_mapper..xml]
+### The error may involve cn.bugstack.infrastructure.persistent.dao.IUserBehaviorRebateOrderDao.queryOrderByOutBusinessNo-Inline
+### The error occurred while setting parameters
+### SQL: select user_id, order_id, behavior_type, rebate_desc, rebate_type, rebate_config, out_business_no, biz_id         from user_behavior_rebate_order_null         where user_id = ? and out_business_no = ?
+### Cause: java.sql.SQLSyntaxErrorException: Table 'big_market.user_behavior_rebate_order_null' doesn't exist
+; bad SQL grammar []; nested exception is java.sql.SQLSyntaxErrorException: Table 'big_market.user_behavior_rebate_order_null' doesn't exist
+	at org.springframework.jdbc.support.SQLErrorCodeSQLExceptionTranslator.doTranslate(SQLErrorCodeSQLExceptionTranslator.java:239)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:70)
+	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:91)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:441)
+	at jdk.proxy2/jdk.proxy2.$Proxy112.selectList(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.selectList(SqlSessionTemplate.java:224)
+	at org.apache.ibatis.binding.MapperMethod.executeForMany(MapperMethod.java:147)
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:80)
+	at org.apache.ibatis.binding.MapperProxy$PlainMethodInvoker.invoke(MapperProxy.java:152)
+	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:85)
+	at jdk.proxy2/jdk.proxy2.$Proxy142.queryOrderByOutBusinessNo(Unknown Source)
+	at cn.bugstack.infrastructure.persistent.repository.BehaviorRebateRepository.queryOrderByOutBusinessNo(BehaviorRebateRepository.java:124)
+	at cn.bugstack.infrastructure.persistent.repository.BehaviorRebateRepository$$FastClassBySpringCGLIB$$2af6d2e0.invoke(<generated>)
+	at org.springframework.cglib.proxy.MethodProxy.invoke(MethodProxy.java:218)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.invokeJoinpoint(CglibAopProxy.java:793)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:137)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:186)
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:763)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:708)
+	at cn.bugstack.infrastructure.persistent.repository.BehaviorRebateRepository$$EnhancerBySpringCGLIB$$10db2877.queryOrderByOutBusinessNo(<generated>)
+	at cn.bugstack.domain.rebate.service.BehaviorRebateService.queryOrderByOutBusinessNo(BehaviorRebateService.java:88)
+	at cn.bugstack.trigger.http.RaffleActivityController.isCalendarSignRebate(RaffleActivityController.java:226)
+	at cn.bugstack.test.trigger.RaffleActivityControllerTest.test_isCalendarSignRebate(RaffleActivityControllerTest.java:58)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.springframework.test.context.junit4.statements.RunBeforeTestExecutionCallbacks.evaluate(RunBeforeTestExecutionCallbacks.java:74)
+	at org.springframework.test.context.junit4.statements.RunAfterTestExecutionCallbacks.evaluate(RunAfterTestExecutionCallbacks.java:84)
+	at org.springframework.test.context.junit4.statements.RunBeforeTestMethodCallbacks.evaluate(RunBeforeTestMethodCallbacks.java:75)
+	at org.springframework.test.context.junit4.statements.RunAfterTestMethodCallbacks.evaluate(RunAfterTestMethodCallbacks.java:86)
+	at org.springframework.test.context.junit4.statements.SpringRepeat.evaluate(SpringRepeat.java:84)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.runChild(SpringJUnit4ClassRunner.java:251)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.runChild(SpringJUnit4ClassRunner.java:97)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.springframework.test.context.junit4.statements.RunBeforeTestClassCallbacks.evaluate(RunBeforeTestClassCallbacks.java:61)
+	at org.springframework.test.context.junit4.statements.RunAfterTestClassCallbacks.evaluate(RunAfterTestClassCallbacks.java:70)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.springframework.test.context.junit4.SpringJUnit4ClassRunner.run(SpringJUnit4ClassRunner.java:190)
+	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+	at com.intellij.junit4.JUnit4IdeaTestRunner.startRunnerWithArgs(JUnit4IdeaTestRunner.java:69)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:232)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
+Caused by: java.sql.SQLSyntaxErrorException: Table 'big_market.user_behavior_rebate_order_null' doesn't exist
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:120)
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:97)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:953)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:370)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java)
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.query(PreparedStatementHandler.java:64)
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.query(RoutingStatementHandler.java:79)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.apache.ibatis.plugin.Plugin.invoke(Plugin.java:63)
+	at jdk.proxy2/jdk.proxy2.$Proxy220.query(Unknown Source)
+	at org.apache.ibatis.executor.SimpleExecutor.doQuery(SimpleExecutor.java:63)
+	at org.apache.ibatis.executor.BaseExecutor.queryFromDatabase(BaseExecutor.java:325)
+	at org.apache.ibatis.executor.BaseExecutor.query(BaseExecutor.java:156)
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:109)
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:89)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:147)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:140)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:427)
 	... 54 common frames omitted
-25-08-15.23:35:39.264 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
-25-08-15.23:35:39.265 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
-25-08-15.23:35:39.265 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
-25-08-15.23:35:39.993 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
-25-08-15.23:35:39.993 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
-25-08-15.23:35:39.994 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
-25-08-15.23:35:39.995 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
-25-08-15.23:35:39.996 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
-25-08-15.23:35:39.996 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
-25-08-15.23:35:45.662 [main            ] INFO  BehaviorRebateServiceTest - Starting BehaviorRebateServiceTest using Java 17.0.13 on lidonghaideMacBook-Pro.local with PID 13884 (started by lidonghai in /Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app)
-25-08-15.23:35:45.662 [main            ] INFO  BehaviorRebateServiceTest - The following 1 profile is active: "dev"
-25-08-15.23:35:45.979 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
-25-08-15.23:35:45.980 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
-25-08-15.23:35:45.994 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 9 ms. Found 0 Redis repository interfaces.
-25-08-15.23:35:46.335 [main            ] INFO  Version                - Redisson 3.23.4
-25-08-15.23:35:46.344 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
-25-08-15.23:35:46.405 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
-25-08-15.23:35:46.415 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
-25-08-15.23:35:47.173 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
-25-08-15.23:35:47.197 [main            ] INFO  CachingConnectionFactory - Attempting to connect to: [127.0.0.1:5672]
-25-08-15.23:35:47.217 [main            ] INFO  CachingConnectionFactory - Created new connection: rabbitConnectionFactory#4544ab46:0/SimpleConnection@467421cc [delegate=amqp://admin@127.0.0.1:5672/, localPort= 51035]
-25-08-15.23:35:47.246 [main            ] INFO  BehaviorRebateServiceTest - Started BehaviorRebateServiceTest in 1.731 seconds (JVM running for 1.996)
-25-08-15.23:35:47.379 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
-25-08-15.23:35:47.451 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
-25-08-15.23:35:47.464 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
-25-08-15.23:35:47.475 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
-25-08-15.23:35:47.536 [main            ] INFO  EventPublisher         - 发送MQ消息 topic:send_rebate message:{"data":{"bizId":"xiaofuge_sku_20250817","rebateConfig":"9011","rebateDesc":"签到返利-sku额度","rebateType":"sku","userId":"xiaofuge"},"id":"56707552904","timestamp":1755272147462}
-25-08-15.23:35:47.539 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  RebateMessageCustomer  - 监听用户行为返利消息 topic: send_rebate message: {"data":{"bizId":"xiaofuge_sku_20250817","rebateConfig":"9011","rebateDesc":"签到返利-sku额度","rebateType":"sku","userId":"xiaofuge"},"id":"56707552904","timestamp":1755272147462}
-25-08-15.23:35:47.543 [main            ] INFO  EventPublisher         - 发送MQ消息 topic:send_rebate message:{"data":{"bizId":"xiaofuge_integral_20250817","rebateConfig":"10","rebateDesc":"签到返利-积分","rebateType":"integral","userId":"xiaofuge"},"id":"36939767993","timestamp":1755272147463}
-25-08-15.23:35:47.547 [main            ] INFO  BehaviorRebateServiceTest - 请求参数：{"behaviorTypeVO":"SIGN","outBusinessNo":"20250817","userId":"xiaofuge"}
-25-08-15.23:35:47.548 [main            ] INFO  BehaviorRebateServiceTest - 测试结果：["336164454302","362956704327"]
-25-08-15.23:35:47.574 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  ActivityBaseActionChain - 活动责任链-基础信息【有效期、状态、库存(sku)】校验开始。sku:9011 activityId:100301
-25-08-15.23:35:47.574 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  ActivitySkuStockActionChain - 活动责任链-商品库存处理【校验&扣减】开始。
-25-08-15.23:35:47.577 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  ActivitySkuStockActionChain - 活动责任链-商品库存处理【有效期、状态、库存(sku)】成功。sku:9011 activityId:100301
-25-08-15.23:35:47.608 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  RebateMessageCustomer  - 监听用户行为返利消息 topic: send_rebate message: {"data":{"bizId":"xiaofuge_integral_20250817","rebateConfig":"10","rebateDesc":"签到返利-积分","rebateType":"integral","userId":"xiaofuge"},"id":"36939767993","timestamp":1755272147463}
-25-08-15.23:35:47.609 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  RebateMessageCustomer  - 监听用户行为返利消息 - 非sku奖励暂时不处理 topic: send_rebate message: {"data":{"bizId":"xiaofuge_integral_20250817","rebateConfig":"10","rebateDesc":"签到返利-积分","rebateType":"integral","userId":"xiaofuge"},"id":"36939767993","timestamp":1755272147463}
-25-08-15.23:35:50.017 [scheduling-1    ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
-25-08-15.23:35:50.032 [scheduling-1    ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
-25-08-15.23:35:50.034 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:35:50.035 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:35:55.003 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:35:55.019 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:35:55.023 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存 sku:9011,activityId:100301
-25-08-15.23:36:00.011 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:36:00.014 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:36:05.005 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:36:05.012 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:36:10.004 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:36:10.011 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:36:15.012 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:36:15.020 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:36:20.004 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:36:20.012 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:36:25.003 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:36:25.015 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:36:30.013 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:36:30.016 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:36:35.005 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:36:35.021 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:36:40.011 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:36:40.019 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:36:45.014 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:36:45.020 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:36:50.005 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:36:50.011 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:36:55.007 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:36:55.010 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:37:00.019 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:37:00.021 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:37:05.015 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:37:05.019 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:37:08.978 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
-25-08-15.23:37:08.979 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
-25-08-15.23:37:08.980 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
-25-08-15.23:37:09.543 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
-25-08-15.23:37:09.543 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
-25-08-15.23:37:09.890 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
-25-08-15.23:37:09.895 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
-25-08-15.23:37:09.896 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
-25-08-15.23:37:09.896 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
-25-08-15.23:37:11.841 [main            ] INFO  BehaviorRebateServiceTest - Starting BehaviorRebateServiceTest using Java 17.0.13 on lidonghaideMacBook-Pro.local with PID 14027 (started by lidonghai in /Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app)
-25-08-15.23:37:11.841 [main            ] INFO  BehaviorRebateServiceTest - The following 1 profile is active: "dev"
-25-08-15.23:37:12.212 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
-25-08-15.23:37:12.213 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
-25-08-15.23:37:12.228 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
-25-08-15.23:37:12.904 [main            ] INFO  Version                - Redisson 3.23.4
-25-08-15.23:37:12.932 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
-25-08-15.23:37:13.085 [redisson-netty-2-5] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
-25-08-15.23:37:13.092 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
-25-08-15.23:37:14.589 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
-25-08-15.23:37:14.642 [main            ] INFO  CachingConnectionFactory - Attempting to connect to: [127.0.0.1:5672]
-25-08-15.23:37:14.678 [main            ] INFO  CachingConnectionFactory - Created new connection: rabbitConnectionFactory#5ebf776c:0/SimpleConnection@188b9a1e [delegate=amqp://admin@127.0.0.1:5672/, localPort= 51149]
-25-08-15.23:37:14.732 [main            ] INFO  BehaviorRebateServiceTest - Started BehaviorRebateServiceTest in 3.045 seconds (JVM running for 3.546)
-25-08-15.23:37:15.024 [scheduling-1    ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
-25-08-15.23:37:15.069 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
-25-08-15.23:37:15.198 [scheduling-1    ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
-25-08-15.23:37:15.200 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
-25-08-15.23:37:15.218 [scheduling-1    ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
-25-08-15.23:37:15.232 [scheduling-1    ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
-25-08-15.23:37:15.233 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:37:15.245 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:37:15.310 [main            ] INFO  EventPublisher         - 发送MQ消息 topic:send_rebate message:{"data":{"bizId":"xiaofuge_sku_20250819","rebateConfig":"9011","rebateDesc":"签到返利-sku额度","rebateType":"sku","userId":"xiaofuge"},"id":"62836569754","timestamp":1755272235220}
-25-08-15.23:37:30.990 [Retail_HikariCP housekeeper] WARN  HikariPool             - Retail_HikariCP - Thread starvation or clock leap detected (housekeeper delta=45s758ms).
-25-08-15.23:37:30.990 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:37:30.992 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  RebateMessageCustomer  - 监听用户行为返利消息 topic: send_rebate message: {"data":{"bizId":"xiaofuge_sku_20250819","rebateConfig":"9011","rebateDesc":"签到返利-sku额度","rebateType":"sku","userId":"xiaofuge"},"id":"62836569754","timestamp":1755272235220}
-25-08-15.23:37:33.215 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:37:33.228 [main            ] INFO  EventPublisher         - 发送MQ消息 topic:send_rebate message:{"data":{"bizId":"xiaofuge_integral_20250819","rebateConfig":"10","rebateDesc":"签到返利-积分","rebateType":"integral","userId":"xiaofuge"},"id":"27789790337","timestamp":1755272235221}
-25-08-15.23:37:55.978 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:37:55.985 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:37:55.986 [main            ] INFO  BehaviorRebateServiceTest - 请求参数：{"behaviorTypeVO":"SIGN","outBusinessNo":"20250819","userId":"xiaofuge"}
-25-08-15.23:37:55.991 [main            ] INFO  BehaviorRebateServiceTest - 测试结果：["576707331570","384455017246"]
-25-08-15.23:38:01.039 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:38:01.554 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:38:30.492 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:38:30.495 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:39:09.335 [Retail_HikariCP housekeeper] WARN  HikariPool             - Retail_HikariCP - Thread starvation or clock leap detected (housekeeper delta=1m8s303ms).
-25-08-15.23:39:09.340 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  ActivityBaseActionChain - 活动责任链-基础信息【有效期、状态、库存(sku)】校验开始。sku:9011 activityId:100301
-25-08-15.23:39:09.342 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  ActivitySkuStockActionChain - 活动责任链-商品库存处理【校验&扣减】开始。
-25-08-15.23:39:09.350 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:39:09.352 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:39:09.361 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  ActivitySkuStockActionChain - 活动责任链-商品库存处理【有效期、状态、库存(sku)】成功。sku:9011 activityId:100301
-25-08-15.23:39:09.384 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
-25-08-15.23:39:09.384 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
-25-08-15.23:39:09.385 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
-25-08-15.23:39:09.502 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
-25-08-15.23:39:10.005 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:39:10.010 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
-25-08-15.23:39:10.343 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
-25-08-15.23:39:10.344 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
-25-08-15.23:39:10.348 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
-25-08-15.23:39:10.349 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
-25-08-15.23:39:10.349 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:40:20.273 [main            ] INFO  RaffleActivityControllerTest - 测试结果：{"code":"0001","data":false,"info":"未知失败"}
+25-09-02.21:40:20.280 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:40:20.281 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:40:20.281 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:40:21.032 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:40:21.035 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:40:21.094 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:40:21.095 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:40:21.096 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:40:21.096 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:42:27.220 [main            ] INFO  RaffleActivityControllerTest - Starting RaffleActivityControllerTest using Java 17.0.13 on lidonghaideMacBook-Pro.local with PID 98439 (started by lidonghai in /Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app)
+25-09-02.21:42:27.221 [main            ] INFO  RaffleActivityControllerTest - The following 1 profile is active: "dev"
+25-09-02.21:42:27.563 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-09-02.21:42:27.564 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-09-02.21:42:27.580 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+25-09-02.21:42:27.924 [main            ] INFO  Version                - Redisson 3.23.4
+25-09-02.21:42:27.938 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+25-09-02.21:42:28.005 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:42:28.012 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:42:28.763 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-09-02.21:42:28.785 [main            ] INFO  CachingConnectionFactory - Attempting to connect to: [127.0.0.1:5672]
+25-09-02.21:42:28.803 [main            ] INFO  CachingConnectionFactory - Created new connection: rabbitConnectionFactory#5d8fd077:0/SimpleConnection@70d16858 [delegate=amqp://admin@127.0.0.1:5672/, localPort= 59961]
+25-09-02.21:42:28.834 [main            ] INFO  RaffleActivityControllerTest - Started RaffleActivityControllerTest in 1.745 seconds (JVM running for 2.033)
+25-09-02.21:42:28.953 [main            ] INFO  RaffleActivityController - 查询用户是否完成日历签到返利开始 userId:xiaofuge
+25-09-02.21:42:28.965 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-02.21:42:29.045 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-02.21:42:29.055 [main            ] INFO  RaffleActivityController - 查询用户是否完成日历签到返利完成 userId:xiaofuge orders.size:2
+25-09-02.21:42:29.104 [main            ] INFO  RaffleActivityControllerTest - 测试结果：{"code":"0000","data":true,"info":"成功"}
+25-09-02.21:42:29.110 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:42:29.111 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:42:29.112 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:42:29.825 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:42:29.831 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:42:29.831 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:42:29.832 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:42:29.832 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:42:29.832 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:43:27.370 [main            ] INFO  RaffleActivityControllerTest - Starting RaffleActivityControllerTest using Java 17.0.13 on lidonghaideMacBook-Pro.local with PID 98470 (started by lidonghai in /Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app)
+25-09-02.21:43:27.370 [main            ] INFO  RaffleActivityControllerTest - The following 1 profile is active: "dev"
+25-09-02.21:43:27.722 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-09-02.21:43:27.723 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-09-02.21:43:27.738 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+25-09-02.21:43:28.089 [main            ] INFO  Version                - Redisson 3.23.4
+25-09-02.21:43:28.100 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+25-09-02.21:43:28.157 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:43:28.164 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:43:28.917 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-09-02.21:43:28.939 [main            ] INFO  CachingConnectionFactory - Attempting to connect to: [127.0.0.1:5672]
+25-09-02.21:43:28.958 [main            ] INFO  CachingConnectionFactory - Created new connection: rabbitConnectionFactory#23358740:0/SimpleConnection@577f81a0 [delegate=amqp://admin@127.0.0.1:5672/, localPort= 60036]
+25-09-02.21:43:28.985 [main            ] INFO  RaffleActivityControllerTest - Started RaffleActivityControllerTest in 1.746 seconds (JVM running for 2.078)
+25-09-02.21:43:29.104 [main            ] INFO  RaffleActivityController - 查询用户活动账户开始 userId:xiaofuge activityId:100301
+25-09-02.21:43:29.116 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-02.21:43:29.197 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-02.21:43:29.258 [main            ] INFO  RaffleActivityController - 查询用户活动账户完成 userId:xiaofuge activityId:100301 dto:{"dayCount":91,"dayCountSurplus":67,"monthCount":91,"monthCountSurplus":67,"totalCount":8891,"totalCountSurplus":29}
+25-09-02.21:43:29.259 [main            ] INFO  RaffleActivityControllerTest - 请求参数：{"activityId":100301,"userId":"xiaofuge"}
+25-09-02.21:43:29.260 [main            ] INFO  RaffleActivityControllerTest - 测试结果：{"code":"0000","data":{"dayCount":91,"dayCountSurplus":67,"monthCount":91,"monthCountSurplus":67,"totalCount":8891,"totalCountSurplus":29},"info":"成功"}
+25-09-02.21:43:29.266 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:43:29.267 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:43:29.268 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:43:29.987 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:43:29.987 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:43:29.987 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:43:29.990 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:43:29.990 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:43:29.990 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:43:55.400 [main            ] INFO  RaffleActivityControllerTest - Starting RaffleActivityControllerTest using Java 17.0.13 on lidonghaideMacBook-Pro.local with PID 98500 (started by lidonghai in /Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app)
+25-09-02.21:43:55.401 [main            ] INFO  RaffleActivityControllerTest - The following 1 profile is active: "dev"
+25-09-02.21:43:55.704 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-09-02.21:43:55.705 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-09-02.21:43:55.718 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 9 ms. Found 0 Redis repository interfaces.
+25-09-02.21:43:56.048 [main            ] INFO  Version                - Redisson 3.23.4
+25-09-02.21:43:56.058 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+25-09-02.21:43:56.122 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:43:56.130 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:43:56.944 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-09-02.21:43:56.965 [main            ] INFO  CachingConnectionFactory - Attempting to connect to: [127.0.0.1:5672]
+25-09-02.21:43:56.980 [main            ] INFO  CachingConnectionFactory - Created new connection: rabbitConnectionFactory#76d1f6ea:0/SimpleConnection@789f5552 [delegate=amqp://admin@127.0.0.1:5672/, localPort= 60073]
+25-09-02.21:43:57.011 [main            ] INFO  RaffleActivityControllerTest - Started RaffleActivityControllerTest in 1.738 seconds (JVM running for 1.983)
+25-09-02.21:43:57.134 [main            ] INFO  RaffleActivityController - 查询用户活动账户开始 userId:xiaofuge1 activityId:100301
+25-09-02.21:43:57.148 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-02.21:43:57.225 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-02.21:43:57.287 [main            ] INFO  RaffleActivityController - 查询用户活动账户完成 userId:xiaofuge1 activityId:100301 dto:{"dayCount":10,"dayCountSurplus":10,"monthCount":10,"monthCountSurplus":10,"totalCount":10,"totalCountSurplus":10}
+25-09-02.21:43:57.289 [main            ] INFO  RaffleActivityControllerTest - 请求参数：{"activityId":100301,"userId":"xiaofuge1"}
+25-09-02.21:43:57.290 [main            ] INFO  RaffleActivityControllerTest - 测试结果：{"code":"0000","data":{"dayCount":10,"dayCountSurplus":10,"monthCount":10,"monthCountSurplus":10,"totalCount":10,"totalCountSurplus":10},"info":"成功"}
+25-09-02.21:43:57.296 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:43:57.296 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:43:57.296 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:43:58.000 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:43:58.002 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:43:58.010 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:43:58.011 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:43:58.011 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:43:58.011 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:45:29.137 [main            ] INFO  RaffleActivityControllerTest - Starting RaffleActivityControllerTest using Java 17.0.13 on lidonghaideMacBook-Pro.local with PID 98560 (started by lidonghai in /Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app)
+25-09-02.21:45:29.138 [main            ] INFO  RaffleActivityControllerTest - The following 1 profile is active: "dev"
+25-09-02.21:45:29.496 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-09-02.21:45:29.497 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-09-02.21:45:29.515 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+25-09-02.21:45:29.865 [main            ] INFO  Version                - Redisson 3.23.4
+25-09-02.21:45:29.875 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+25-09-02.21:45:29.935 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:45:29.943 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:45:30.716 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-09-02.21:45:30.738 [main            ] INFO  CachingConnectionFactory - Attempting to connect to: [127.0.0.1:5672]
+25-09-02.21:45:30.754 [main            ] INFO  CachingConnectionFactory - Created new connection: rabbitConnectionFactory#3580134d:0/SimpleConnection@20505460 [delegate=amqp://admin@127.0.0.1:5672/, localPort= 60143]
+25-09-02.21:45:30.778 [main            ] INFO  RaffleActivityControllerTest - Started RaffleActivityControllerTest in 1.782 seconds (JVM running for 2.051)
+25-09-02.21:45:30.902 [main            ] INFO  RaffleActivityController - 查询用户活动账户开始 userId:xiaofuge2 activityId:100301
+25-09-02.21:45:30.915 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-02.21:45:30.994 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-02.21:45:31.055 [main            ] INFO  RaffleActivityController - 查询用户活动账户完成 userId:xiaofuge2 activityId:100301 dto:{"dayCount":0,"dayCountSurplus":0,"monthCount":0,"monthCountSurplus":0,"totalCount":0,"totalCountSurplus":0}
+25-09-02.21:45:31.057 [main            ] INFO  RaffleActivityControllerTest - 请求参数：{"activityId":100301,"userId":"xiaofuge2"}
+25-09-02.21:45:31.058 [main            ] INFO  RaffleActivityControllerTest - 测试结果：{"code":"0000","data":{"dayCount":0,"dayCountSurplus":0,"monthCount":0,"monthCountSurplus":0,"totalCount":0,"totalCountSurplus":0},"info":"成功"}
+25-09-02.21:45:31.065 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:45:31.065 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:45:31.066 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:45:31.784 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:45:31.784 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:45:31.784 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:45:31.786 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:45:31.787 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:45:31.787 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:46:53.883 [main            ] INFO  RaffleStrategyControllerTest - Starting RaffleStrategyControllerTest using Java 17.0.13 on lidonghaideMacBook-Pro.local with PID 98618 (started by lidonghai in /Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app)
+25-09-02.21:46:53.884 [main            ] INFO  RaffleStrategyControllerTest - The following 1 profile is active: "dev"
+25-09-02.21:46:54.243 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-09-02.21:46:54.244 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-09-02.21:46:54.259 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+25-09-02.21:46:54.610 [main            ] INFO  Version                - Redisson 3.23.4
+25-09-02.21:46:54.621 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+25-09-02.21:46:54.684 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:46:54.692 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-02.21:46:55.443 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-09-02.21:46:55.468 [main            ] INFO  CachingConnectionFactory - Attempting to connect to: [127.0.0.1:5672]
+25-09-02.21:46:55.486 [main            ] INFO  CachingConnectionFactory - Created new connection: rabbitConnectionFactory#68f79b7c:0/SimpleConnection@7b44e98e [delegate=amqp://admin@127.0.0.1:5672/, localPort= 60254]
+25-09-02.21:46:55.512 [main            ] INFO  RaffleStrategyControllerTest - Started RaffleStrategyControllerTest in 1.77 seconds (JVM running for 2.037)
+25-09-02.21:46:55.638 [main            ] INFO  RaffleStrategyController - 查询抽奖策略权重规则配置开始 userId:xiaofuge activityId：100301
+25-09-02.21:46:55.647 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-02.21:46:55.724 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-02.21:46:55.778 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-02.21:46:55.790 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-02.21:46:55.850 [main            ] INFO  RaffleStrategyController - 查询抽奖策略权重规则配置完成 userId:xiaofuge activityId：100301 response: {"code":"0000","data":[{"ruleWeightCount":4000,"strategyAwards":[{"awardId":102,"awardTitle":"OpenAI会员卡"},{"awardId":103,"awardTitle":"支付优惠券"},{"awardId":104,"awardTitle":"小米台灯"},{"awardId":105,"awardTitle":"小米su7周体验"}],"userActivityAccountTotalUseCount":8862},{"ruleWeightCount":60,"strategyAwards":[{"awardId":102,"awardTitle":"OpenAI会员卡"}],"userActivityAccountTotalUseCount":8862},{"ruleWeightCount":5000,"strategyAwards":[{"awardId":102,"awardTitle":"OpenAI会员卡"},{"awardId":103,"awardTitle":"支付优惠券"},{"awardId":104,"awardTitle":"小米台灯"},{"awardId":105,"awardTitle":"小米su7周体验"},{"awardId":106,"awardTitle":"轻奢办公椅"},{"awardId":107,"awardTitle":"小霸王游戏机"}],"userActivityAccountTotalUseCount":8862},{"ruleWeightCount":6000,"strategyAwards":[{"awardId":102,"awardTitle":"OpenAI会员卡"},{"awardId":103,"awardTitle":"支付优惠券"},{"awardId":104,"awardTitle":"小米台灯"},{"awardId":105,"awardTitle":"小米su7周体验"},{"awardId":106,"awardTitle":"轻奢办公椅"},{"awardId":107,"awardTitle":"小霸王游戏机"},{"awardId":108,"awardTitle":"暴走玩偶"}],"userActivityAccountTotalUseCount":8862}],"info":"成功"}
+25-09-02.21:46:55.851 [main            ] INFO  RaffleStrategyControllerTest - 请求参数：{"activityId":100301,"userId":"xiaofuge"}
+25-09-02.21:46:55.851 [main            ] INFO  RaffleStrategyControllerTest - 测试结果：{"code":"0000","data":[{"ruleWeightCount":4000,"strategyAwards":[{"awardId":102,"awardTitle":"OpenAI会员卡"},{"awardId":103,"awardTitle":"支付优惠券"},{"awardId":104,"awardTitle":"小米台灯"},{"awardId":105,"awardTitle":"小米su7周体验"}],"userActivityAccountTotalUseCount":8862},{"ruleWeightCount":60,"strategyAwards":[{"awardId":102,"awardTitle":"OpenAI会员卡"}],"userActivityAccountTotalUseCount":8862},{"ruleWeightCount":5000,"strategyAwards":[{"awardId":102,"awardTitle":"OpenAI会员卡"},{"awardId":103,"awardTitle":"支付优惠券"},{"awardId":104,"awardTitle":"小米台灯"},{"awardId":105,"awardTitle":"小米su7周体验"},{"awardId":106,"awardTitle":"轻奢办公椅"},{"awardId":107,"awardTitle":"小霸王游戏机"}],"userActivityAccountTotalUseCount":8862},{"ruleWeightCount":6000,"strategyAwards":[{"awardId":102,"awardTitle":"OpenAI会员卡"},{"awardId":103,"awardTitle":"支付优惠券"},{"awardId":104,"awardTitle":"小米台灯"},{"awardId":105,"awardTitle":"小米su7周体验"},{"awardId":106,"awardTitle":"轻奢办公椅"},{"awardId":107,"awardTitle":"小霸王游戏机"},{"awardId":108,"awardTitle":"暴走玩偶"}],"userActivityAccountTotalUseCount":8862}],"info":"成功"}
+25-09-02.21:46:55.858 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:46:55.859 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:46:55.859 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-02.21:46:56.510 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:46:56.510 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:46:56.511 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-02.21:46:56.512 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:46:56.512 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-02.21:46:56.512 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped

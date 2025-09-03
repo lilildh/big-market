@@ -17,5 +17,6 @@ import java.util.List;
 public interface IUserBehaviorRebateOrderDao {
     void insert(UserBehaviorRebateOrder userBehaviorRebateOrder);
 
+    @DBRouter
     List<UserBehaviorRebateOrder> queryOrderByOutBusinessNo(UserBehaviorRebateOrder userBehaviorRebateOrderReq);
 }

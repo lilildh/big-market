@@ -45,7 +45,7 @@ public class DefaultChainFactory {
    @Getter
    @AllArgsConstructor
    public enum LogicModel {
-       RULE_WIGHT("rule_weight","权重规则"),
+       RULE_WEIGHT("rule_weight","权重规则"),
        RULE_BLACKLIST("rule_blacklist","黑名单规则"),
        RULE_DEFAULT("rule_default","默认抽奖"),
        ;
