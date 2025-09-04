@@ -23,4 +23,8 @@ public interface IRaffleActivityAccountDao {
     void updateActivityAccountMonthSurplusImageQuota(RaffleActivityAccount build);
 
     void updateActivityAccountDaySurplusImageQuota(RaffleActivityAccount build);
+
+    void updateActivityAccountDaySubtractionQuota(RaffleActivityAccount build);
+
+    void updateActivityAccountMonthSubtractionQuota(RaffleActivityAccount build);
 }
