@@ -2,7 +2,7 @@ package cn.bugstack.domain.strategy.service.rule.chain;
 
 import cn.bugstack.domain.strategy.service.rule.chain.factory.DefaultChainFactory;
 
-public interface ILogicChain extends ILogicChainArmory{
+public interface ILogicChain extends ILogicChainArmory, Cloneable{
     /**
      * 抽奖策略
      * @param strategyId
