@@ -1462,3 +1462,106 @@
 25-09-08.10:52:29.280 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
 25-09-08.10:52:29.280 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
 25-09-08.10:52:29.280 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-08.20:33:20.308 [main            ] INFO  CreditAdjustServiceTest - Starting CreditAdjustServiceTest using Java 17.0.13 on lidonghaideMacBook-Pro.local with PID 58086 (started by lidonghai in /Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app)
+25-09-08.20:33:20.309 [main            ] INFO  CreditAdjustServiceTest - The following 1 profile is active: "dev"
+25-09-08.20:33:20.669 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-09-08.20:33:20.670 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-09-08.20:33:20.685 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+25-09-08.20:33:21.050 [main            ] INFO  Version                - Redisson 3.23.4
+25-09-08.20:33:21.061 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+25-09-08.20:33:21.125 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-08.20:33:21.133 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-08.20:33:21.950 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-09-08.20:33:21.975 [main            ] INFO  CachingConnectionFactory - Attempting to connect to: [127.0.0.1:5672]
+25-09-08.20:33:22.002 [main            ] INFO  CachingConnectionFactory - Created new connection: rabbitConnectionFactory#43090195:0/SimpleConnection@74ab8610 [delegate=amqp://admin@127.0.0.1:5672/, localPort= 52739]
+25-09-08.20:33:22.029 [main            ] INFO  CreditAdjustServiceTest - Started CreditAdjustServiceTest in 1.869 seconds (JVM running for 2.173)
+25-09-08.20:33:22.158 [main            ] INFO  CreditAdjustService    - 增加账户积分额度开始 userId:xiaofuge tradeName:REBATE amount:10.19
+25-09-08.20:33:22.176 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-08.20:33:22.265 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-08.20:33:22.289 [main            ] INFO  CreditAdjustService    - 增加账户积分额度完成 userId:xiaofuge orderId:335510166496
+25-09-08.20:33:22.295 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-08.20:33:22.295 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-08.20:33:22.295 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-08.20:33:23.029 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-08.20:33:23.029 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-08.20:33:23.030 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-08.20:33:23.031 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-08.20:33:23.031 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-08.20:33:23.031 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-08.20:33:40.529 [main            ] INFO  CreditAdjustServiceTest - Starting CreditAdjustServiceTest using Java 17.0.13 on lidonghaideMacBook-Pro.local with PID 58109 (started by lidonghai in /Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app)
+25-09-08.20:33:40.529 [main            ] INFO  CreditAdjustServiceTest - The following 1 profile is active: "dev"
+25-09-08.20:33:40.881 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-09-08.20:33:40.882 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-09-08.20:33:40.899 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+25-09-08.20:33:41.236 [main            ] INFO  Version                - Redisson 3.23.4
+25-09-08.20:33:41.246 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+25-09-08.20:33:41.304 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-08.20:33:41.313 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-08.20:33:42.073 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-09-08.20:33:42.094 [main            ] INFO  CachingConnectionFactory - Attempting to connect to: [127.0.0.1:5672]
+25-09-08.20:33:42.109 [main            ] INFO  CachingConnectionFactory - Created new connection: rabbitConnectionFactory#6338afe2:0/SimpleConnection@1be3a294 [delegate=amqp://admin@127.0.0.1:5672/, localPort= 52779]
+25-09-08.20:33:42.141 [main            ] INFO  CreditAdjustServiceTest - Started CreditAdjustServiceTest in 1.746 seconds (JVM running for 2.01)
+25-09-08.20:33:42.255 [main            ] INFO  CreditAdjustService    - 增加账户积分额度开始 userId:xiaofuge tradeName:REBATE amount:-10.19
+25-09-08.20:33:42.268 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-08.20:33:42.343 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-08.20:33:42.367 [main            ] INFO  CreditAdjustService    - 增加账户积分额度完成 userId:xiaofuge orderId:172109299864
+25-09-08.20:33:42.373 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-08.20:33:42.374 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-08.20:33:42.374 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-08.20:33:43.137 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-08.20:33:43.138 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-08.20:33:43.140 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-08.20:33:43.142 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-08.20:33:43.142 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-08.20:33:43.143 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-08.20:34:09.175 [main            ] INFO  BehaviorRebateServiceTest - Starting BehaviorRebateServiceTest using Java 17.0.13 on lidonghaideMacBook-Pro.local with PID 58148 (started by lidonghai in /Users/lidonghai/Documents/IdeaProjects/big-market/big-market-app)
+25-09-08.20:34:09.175 [main            ] INFO  BehaviorRebateServiceTest - The following 1 profile is active: "dev"
+25-09-08.20:34:09.527 [main            ] INFO  RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+25-09-08.20:34:09.528 [main            ] INFO  RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+25-09-08.20:34:09.544 [main            ] INFO  RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+25-09-08.20:34:09.894 [main            ] INFO  Version                - Redisson 3.23.4
+25-09-08.20:34:09.905 [main            ] WARN  DnsServerAddressStreamProviders - Can not find io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider in the classpath, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'
+25-09-08.20:34:09.968 [redisson-netty-2-4] INFO  MasterPubSubConnectionPool - 1 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-08.20:34:09.976 [redisson-netty-2-13] INFO  MasterConnectionPool   - 5 connections initialized for 127.0.0.1/127.0.0.1:16379
+25-09-08.20:34:10.741 [main            ] INFO  EndpointLinksResolver  - Exposing 1 endpoint(s) beneath base path '/actuator'
+25-09-08.20:34:10.762 [main            ] INFO  CachingConnectionFactory - Attempting to connect to: [127.0.0.1:5672]
+25-09-08.20:34:10.782 [main            ] INFO  CachingConnectionFactory - Created new connection: rabbitConnectionFactory#73958426:0/SimpleConnection@40b958c5 [delegate=amqp://admin@127.0.0.1:5672/, localPort= 52827]
+25-09-08.20:34:10.814 [main            ] INFO  BehaviorRebateServiceTest - Started BehaviorRebateServiceTest in 1.772 seconds (JVM running for 2.055)
+25-09-08.20:34:10.935 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-08.20:34:11.012 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-08.20:34:11.027 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-08.20:34:11.041 [main            ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-08.20:34:11.116 [main            ] INFO  EventPublisher         - 发送MQ消息 topic:send_rebate message:{"data":{"bizId":"xiaofuge_sku_20250908","rebateConfig":"9011","rebateDesc":"签到返利-sku额度","rebateType":"sku","userId":"xiaofuge"},"id":"30825601988","timestamp":1757334851026}
+25-09-08.20:34:11.120 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  RebateMessageCustomer  - 监听用户行为返利消息 topic: send_rebate message: {"data":{"bizId":"xiaofuge_sku_20250908","rebateConfig":"9011","rebateDesc":"签到返利-sku额度","rebateType":"sku","userId":"xiaofuge"},"id":"30825601988","timestamp":1757334851026}
+25-09-08.20:34:11.124 [main            ] INFO  EventPublisher         - 发送MQ消息 topic:send_rebate message:{"data":{"bizId":"xiaofuge_integral_20250908","rebateConfig":"10","rebateDesc":"签到返利-积分","rebateType":"integral","userId":"xiaofuge"},"id":"54428505976","timestamp":1757334851026}
+25-09-08.20:34:11.129 [main            ] INFO  BehaviorRebateServiceTest - 请求参数：{"behaviorTypeVO":"SIGN","outBusinessNo":"20250908","userId":"xiaofuge"}
+25-09-08.20:34:11.130 [main            ] INFO  BehaviorRebateServiceTest - 测试结果：["241840093238","952851088821"]
+25-09-08.20:34:11.164 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  ActivityBaseActionChain - 活动责任链-基础信息【有效期、状态、库存(sku)】校验开始。sku:9011 activityId:100301
+25-09-08.20:34:11.164 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  ActivitySkuStockActionChain - 活动责任链-商品库存处理【校验&扣减】开始。
+25-09-08.20:34:11.169 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  ActivityRepository     - 活动sku库存加锁失败 activity_sku_stock_count_key_9011_-1
+25-09-08.20:34:11.171 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  RebateMessageCustomer  - 监听用户行为返利消息 topic: send_rebate message: {"data":{"bizId":"xiaofuge_integral_20250908","rebateConfig":"10","rebateDesc":"签到返利-积分","rebateType":"integral","userId":"xiaofuge"},"id":"54428505976","timestamp":1757334851026}
+25-09-08.20:34:11.172 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  CreditAdjustService    - 增加账户积分额度开始 userId:xiaofuge tradeName:REBATE amount:10
+25-09-08.20:34:11.189 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-1] INFO  CreditAdjustService    - 增加账户积分额度完成 userId:xiaofuge orderId:286022561371
+25-09-08.20:34:15.018 [scheduling-1    ] INFO  HikariDataSource       - Retail_HikariCP - Starting...
+25-09-08.20:34:15.030 [scheduling-1    ] INFO  HikariDataSource       - Retail_HikariCP - Start completed.
+25-09-08.20:34:15.033 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-08.20:34:15.035 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-08.20:34:20.001 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-08.20:34:20.016 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-08.20:34:25.002 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-08.20:34:25.013 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-08.20:34:30.007 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-08.20:34:30.009 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-08.20:34:35.002 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-08.20:34:35.017 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-08.20:34:40.018 [scheduling-1    ] INFO  UpdateActivitySkuStockJob - 定时任务，更新sku库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-08.20:34:40.023 [scheduling-1    ] INFO  UpdateAwardStockJob    - 定时任务，更新奖品消耗库存【延迟队列获取，降低对数据库的更新频次，不要产生竞争】
+25-09-08.20:34:40.363 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-08.20:34:40.367 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-08.20:34:40.367 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Waiting for workers to finish.
+25-09-08.20:34:40.896 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#0-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-08.20:34:40.897 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#2-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-08.20:34:41.287 [org.springframework.amqp.rabbit.RabbitListenerEndpointContainer#1-2] INFO  SimpleMessageListenerContainer - Successfully waited for workers to finish.
+25-09-08.20:34:41.291 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-08.20:34:41.292 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
+25-09-08.20:34:41.293 [SpringApplicationShutdownHook] INFO  SimpleMessageListenerContainer - Shutdown ignored - container is already stopped
