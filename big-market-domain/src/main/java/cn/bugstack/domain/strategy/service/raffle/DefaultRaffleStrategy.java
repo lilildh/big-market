@@ -112,6 +112,7 @@ public class DefaultRaffleStrategy extends AbstractRaffleStrategy implements IRa
     @Override
     public DefaultChainFactory.StrategyAwardVO raffleLogicChain(String userId, Long strategyId) {
         ILogicChain logicChain = chainFactory.openLogicChain(strategyId);
+        log.info("抽奖策略-责任链 userId:{} strategyId:{}", userId, strategyId);
         return logicChain.logic(userId, strategyId);
     }
 
@@ -123,6 +124,7 @@ public class DefaultRaffleStrategy extends AbstractRaffleStrategy implements IRa
                     .awardId(awardId)
                     .build();
         }
+        log.info("抽奖策略-规则树 userId:{} strategyId:{} awardId:{}", userId, strategyId, awardId);
         RuleTreeVO ruleTreeVO = repository.queryRuleTreeVOByTreeId(strategyAwardRuleModelVO.getRuleModels());
         if (ruleTreeVO == null) {
             throw new RuntimeException("存在抽奖策略配置的规则模型 Key，未在库表" +

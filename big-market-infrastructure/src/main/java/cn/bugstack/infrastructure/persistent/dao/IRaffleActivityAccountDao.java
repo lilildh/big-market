@@ -27,4 +27,6 @@ public interface IRaffleActivityAccountDao {
     void updateActivityAccountDaySubtractionQuota(RaffleActivityAccount build);
 
     void updateActivityAccountMonthSubtractionQuota(RaffleActivityAccount build);
+
+    RaffleActivityAccount queryAccountByUserId(RaffleActivityAccount raffleActivityAccount);
 }

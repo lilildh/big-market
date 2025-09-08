@@ -44,6 +44,7 @@ public abstract class AbstractRaffleStrategy implements IRaffleStrategy{
         if (null == strategyId || StringUtils.isBlank(userId)) {
             throw new AppException(ResponseCode.ILLEGAL_PARAMETER.getCode(), ResponseCode.ILLEGAL_PARAMETER.getInfo());
         }
+        log.info("抽奖策略计算 userId:{} strategyId:{}", userId, strategyId);
         /*// 2. 策略查询
         StrategyEntity strategy = repository.queryStrategyEntityByStrategyId(strategyId);
         // 抽奖前规则过滤
@@ -69,8 +70,8 @@ public abstract class AbstractRaffleStrategy implements IRaffleStrategy{
         DefaultChainFactory.StrategyAwardVO chainStrategyAwardVO = raffleLogicChain(userId, strategyId);
         log.info("抽奖策略计算-责任链 {} {} {} {}", userId, strategyId, chainStrategyAwardVO.getAwardId(), chainStrategyAwardVO.getLogicModel());
         if (!DefaultChainFactory.LogicModel.RULE_DEFAULT.getCode().equals(chainStrategyAwardVO.getLogicModel())){
-            // TODO awardConfig 暂时为空。黑名单指定积分奖品，后续需要在库表中配置上对应的1积分值，并获取到。
-            return buildRaffleAwardEntity(chainStrategyAwardVO.getAwardId(), strategyId, null);
+
+            return buildRaffleAwardEntity(chainStrategyAwardVO.getAwardId(), strategyId, chainStrategyAwardVO.getAwardRuleValue());
         }
 
         // 抽奖中
