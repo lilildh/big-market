@@ -1,10 +1,14 @@
-package cn.bugstack.domain.credit.service;
+package cn.bugstack.domain.credit.service.adjust;
 
+import cn.bugstack.domain.credit.event.CreditAdjustSuccessMessageEvent;
 import cn.bugstack.domain.credit.model.aggregate.TradeAggregate;
 import cn.bugstack.domain.credit.model.entity.CreditAccountEntity;
 import cn.bugstack.domain.credit.model.entity.CreditOrderEntity;
+import cn.bugstack.domain.credit.model.entity.TaskEntity;
 import cn.bugstack.domain.credit.model.entity.TradeEntity;
 import cn.bugstack.domain.credit.repository.ICreditRepository;
+import cn.bugstack.domain.credit.service.ICreditAdjustService;
+import cn.bugstack.types.event.BaseEvent;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
 
@@ -21,6 +25,9 @@ public class CreditAdjustService implements ICreditAdjustService {
 
     @Resource
     private ICreditRepository creditRepository;
+    @Resource
+    private CreditAdjustSuccessMessageEvent creditAdjustSuccessMessageEvent;
+
     @Override
     public String createOrder(TradeEntity tradeEntity) {
         log.info("增加账户积分额度开始 userId:{} tradeName:{} amount:{}", tradeEntity.getUserId(), tradeEntity.getTradeName(), tradeEntity.getAmount());
@@ -37,11 +44,27 @@ public class CreditAdjustService implements ICreditAdjustService {
                 tradeEntity.getAmount(),
                 tradeEntity.getOutBusinessNo()
         );
+        // 构建任务对象
+         BaseEvent.EventMessage<CreditAdjustSuccessMessageEvent.CreditAdjustSuccessMessage> creditAdjustSuccessMessage = creditAdjustSuccessMessageEvent.buildEventMessage(
+                CreditAdjustSuccessMessageEvent.CreditAdjustSuccessMessage.builder()
+                        .userId(tradeEntity.getUserId())
+                        .orderId(creditOrderEntity.getOrderId())
+                        .amount(tradeEntity.getAmount())
+                        .outBusinessNo(tradeEntity.getOutBusinessNo())
+                        .build()
+        );
+        TaskEntity taskEntity = TradeAggregate.createTaskEntity(
+                tradeEntity.getUserId(),
+                creditAdjustSuccessMessageEvent.topic(),
+                creditAdjustSuccessMessage.getId(),
+                creditAdjustSuccessMessage
+        );
         // 3. 构建交易聚合对象
         TradeAggregate tradeAggregate = TradeAggregate.builder()
                 .userId(tradeEntity.getUserId())
                 .creditAccountEntity(creditAccountEntity)
                 .creditOrderEntity(creditOrderEntity)
+                .taskEntity(taskEntity)
                 .build();
         // 保存积分交易订单
         creditRepository.saveUserCreditTradeOrder(tradeAggregate);

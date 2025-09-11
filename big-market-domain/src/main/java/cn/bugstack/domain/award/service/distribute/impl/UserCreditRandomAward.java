@@ -1,4 +1,4 @@
-package cn.bugstack.domain.award.service.distribute.Impl;
+package cn.bugstack.domain.award.service.distribute.impl;
 
 import cn.bugstack.domain.award.model.aggregate.GiveOutPrizesAggregate;
 import cn.bugstack.domain.award.model.entity.DistributeAwardEntity;
