@@ -25,6 +25,7 @@ import org.springframework.stereotype.Repository;
 import org.springframework.transaction.support.TransactionTemplate;
 
 import javax.annotation.Resource;
+import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Date;
 import java.util.List;
@@ -52,6 +53,8 @@ public class ActivityRepository implements IActivityRepository {
     private IRaffleActivityOrderDao raffleActivityOrderDao;
     @Resource
     private IRaffleActivityAccountDao raffleActivityAccountDao;
+    @Resource
+    private IUserCreditAccountDao userCreditAccountDao;
     @Resource
     private TransactionTemplate transactionTemplate;
     @Resource
@@ -210,7 +213,10 @@ public class ActivityRepository implements IActivityRepository {
         RaffleActivityOrder raffleActivityOrderReq = new RaffleActivityOrder();
         raffleActivityOrderReq.setUserId(userId);
         raffleActivityOrderReq.setOutBusinessNo(outBusinessNo);
-        RaffleActivityOrder raffleActivityOrderRes = raffleActivityOrderDao. queryRaffleActivityOrder(raffleActivityOrderReq);
+        RaffleActivityOrder raffleActivityOrderRes = raffleActivityOrderDao.queryRaffleActivityOrder(raffleActivityOrderReq);
+        if (null == raffleActivityOrderRes){
+            return;
+        }
         // 账户对象 - 总
         RaffleActivityAccount raffleActivityAccount = new RaffleActivityAccount();
         raffleActivityAccount.setUserId(raffleActivityOrderRes.getUserId());
@@ -270,7 +276,9 @@ public class ActivityRepository implements IActivityRepository {
                 }
             });
         }finally {
-            lock.unlock();
+            if (lock.isLocked()) {
+                lock.unlock();
+            }
             dbRouter.clear();
         }
 
@@ -612,6 +620,7 @@ public class ActivityRepository implements IActivityRepository {
                 .activityId(activityId)
                 .userId(userId)
                 .build());
+        if (null == raffleActivityAccount) return 0;
         return raffleActivityAccount.getTotalCount() - raffleActivityAccount.getTotalCountSurplus();
 
     }
@@ -699,9 +708,19 @@ public class ActivityRepository implements IActivityRepository {
             dbRouter.clear();
         }
     }
-
-
-
+    @Override
+    public BigDecimal queryUserCreditAccountAmount(String userId) {
+        try {
+            dbRouter.doRouter(userId);
+            UserCreditAccount userCreditAccountReq = new UserCreditAccount();
+            userCreditAccountReq.setUserId(userId);
+            UserCreditAccount userCreditAccount = userCreditAccountDao.queryUserCreditAccount(userCreditAccountReq);
+            if (null == userCreditAccount) return BigDecimal.ZERO;
+            return userCreditAccount.getAvailableAmount();
+        } finally {
+            dbRouter.clear();
+        }
+    }
 }
 
 
