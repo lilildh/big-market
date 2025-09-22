@@ -105,6 +105,9 @@
             <groupId>cn.bugstack</groupId>
             <artifactId>big-market-infrastructure</artifactId>
         </dependency>
+
+
+
     </dependencies>
 
     <build>
