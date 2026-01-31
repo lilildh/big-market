@@ -7,6 +7,7 @@ import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Component;
 
 import javax.annotation.Resource;
+
 /**
  * @author Fuzhengwei bugstack.cn @小傅哥
  * @description 更新活动sku库存任务

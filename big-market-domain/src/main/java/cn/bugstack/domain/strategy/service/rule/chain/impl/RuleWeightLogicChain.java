@@ -32,7 +32,7 @@ public class RuleWeightLogicChain extends AbstractLogicChain {
         log.info("抽奖责任链-权重开始 userId: {} strategyId: {} ruleModel: {}", userId, strategyId, ruleModel());
         String ruleValue = repository.queryStrategyRuleValue(strategyId, ruleModel());
         Map<Long, String> ruleValueMap = getAnalyticalValue(ruleValue);
-        List<Long>  analyticalSortedKeys= ruleValueMap.keySet().stream().sorted().collect(Collectors.toList());
+        List<Long>  analyticalSortedKeys = ruleValueMap.keySet().stream().sorted().collect(Collectors.toList());
         Long nextValue = null;
         Integer userScore = repository.queryActivityAccountTotalUseCount(userId, strategyId);
         for(Long score : analyticalSortedKeys){

@@ -16,9 +16,9 @@ import cn.bugstack.types.exception.AppException;
 import cn.bugstack.types.model.Response;
 import com.alibaba.fastjson.JSON;
 import lombok.extern.slf4j.Slf4j;
+import org.apache.dubbo.config.annotation.DubboService;
 import org.junit.platform.commons.util.StringUtils;
 import org.springframework.web.bind.annotation.*;
-
 
 import javax.annotation.Resource;
 import java.util.ArrayList;
@@ -29,6 +29,7 @@ import java.util.Map;
 @RestController()
 @CrossOrigin("${app.config.cross-origin}")
 @RequestMapping("/api/${app.config.api-version}/raffle/strategy")
+@DubboService(version = "1.0")
 public class RaffleStrategyController implements IRaffleStrategyService {
 
     @Resource
@@ -41,7 +42,6 @@ public class RaffleStrategyController implements IRaffleStrategyService {
     private IRaffleRule raffleRule;
     @Resource
     private IRaffleActivityAccountQuotaService raffleActivityAccountQuotaService;
-
 
 
     /**
@@ -65,13 +65,14 @@ public class RaffleStrategyController implements IRaffleStrategyService {
             log.info("抽奖策略装配完成 strategyId：{} response: {}", strategyId, JSON.toJSONString(response));
             return response;
         } catch (Exception e) {
-            log.error("抽奖策略装配失败 strategyId:{}", strategyId,e);
+            log.error("抽奖策略装配失败 strategyId:{}", strategyId, e);
             return Response.<Boolean>builder()
                     .code(ResponseCode.UN_ERROR.getCode())
                     .info(ResponseCode.UN_ERROR.getInfo())
                     .build();
         }
     }
+
     /**
      * 查询奖品列表
      * <a href="http://localhost:8091/api/v1/raffle/strategy/query_raffle_award_list">/api/v1/raffle/query_raffle_award_list</a>
@@ -102,15 +103,15 @@ public class RaffleStrategyController implements IRaffleStrategyService {
             // 5. 查询抽奖次数 - 用户已经参与的抽奖次数
             Integer dayPartakeCount = raffleActivityAccountQuotaService.queryRaffleActivityAccountDayPartakeCount(request.getActivityId(), request.getUserId());
             List<RaffleAwardListResponseDTO> raffleAwardListResponseDTOS = new ArrayList<>(strategyAwardEntities.size());
-            for (StrategyAwardEntity strategyAwardEntity : strategyAwardEntities){
-                Integer awardRuleLockCount =ruleLockCountMap.get(strategyAwardEntity.getRuleModels());
+            for (StrategyAwardEntity strategyAwardEntity : strategyAwardEntities) {
+                Integer awardRuleLockCount = ruleLockCountMap.get(strategyAwardEntity.getRuleModels());
                 RaffleAwardListResponseDTO raffleAwardListResponseDTO = RaffleAwardListResponseDTO.builder()
                         .awardId(strategyAwardEntity.getAwardId())
                         .awardTitle(strategyAwardEntity.getAwardTitle())
                         .awardSubtitle(strategyAwardEntity.getAwardSubtitle())
                         .awardRuleLockCount(awardRuleLockCount)
-                        .isAwardUnlock(null == awardRuleLockCount || awardRuleLockCount  <= dayPartakeCount)
-                        .waitUnLockCount(awardRuleLockCount == null ||  awardRuleLockCount  <= dayPartakeCount ? 0 : awardRuleLockCount-dayPartakeCount)
+                        .isAwardUnlock(null == awardRuleLockCount || awardRuleLockCount <= dayPartakeCount)
+                        .waitUnLockCount(awardRuleLockCount == null || awardRuleLockCount <= dayPartakeCount ? 0 : awardRuleLockCount - dayPartakeCount)
                         .sort(strategyAwardEntity.getSort())
                         .build();
                 raffleAwardListResponseDTOS.add(raffleAwardListResponseDTO);
@@ -130,6 +131,7 @@ public class RaffleStrategyController implements IRaffleStrategyService {
                     .build();
         }
     }
+
     /**
      * 随机抽奖接口
      * <a href="http://localhost:8091/api/v1/raffle/random_raffle">/api/v1/raffle/random_raffle</a>
@@ -170,6 +172,7 @@ public class RaffleStrategyController implements IRaffleStrategyService {
                     .build();
         }
     }
+
     /**
      * &#x67E5;&#x8BE2;&#x62BD;&#x5956;&#x7B56;&#x7565;&#x6743;&#x91CD;&#x89C4;&#x5219;&#x914D;&#x7F6E;
      * curl --request POST \
@@ -184,7 +187,7 @@ public class RaffleStrategyController implements IRaffleStrategyService {
     @RequestMapping(value = "query_raffle_strategy_rule_weight", method = RequestMethod.POST)
     @Override
     public Response<List<RaffleStrategyRuleWeightResponseDTO>> queryRaffleStrategyRuleWeight(@RequestBody RaffleStrategyRuleWeightRequestDTO request) {
-        try{
+        try {
             log.info("查询抽奖策略权重规则配置开始 userId:{} activityId：{}", request.getUserId(), request.getActivityId());
             // 1. 参数校验
             if (StringUtils.isBlank(request.getUserId()) || null == request.getActivityId()) {
@@ -193,14 +196,14 @@ public class RaffleStrategyController implements IRaffleStrategyService {
             // 查询规则
             List<RuleWeightVO> ruleWeightVOS = raffleRule.queryAwardRuleWeightByActivityId(request.getActivityId());
             // 查询用户抽奖总次数
-            Integer  userActivityAccountTotalUseCount = raffleActivityAccountQuotaService.queryRaffleActivityAccountPartakeCount(request.getActivityId(), request.getUserId());
+            Integer userActivityAccountTotalUseCount = raffleActivityAccountQuotaService.queryRaffleActivityAccountPartakeCount(request.getActivityId(), request.getUserId());
             List<RaffleStrategyRuleWeightResponseDTO> raffleStrategyRuleWeightList = new ArrayList<>();
-            for (RuleWeightVO ruleWeightVO : ruleWeightVOS){
+            for (RuleWeightVO ruleWeightVO : ruleWeightVOS) {
                 RaffleStrategyRuleWeightResponseDTO raffleStrategyRuleWeight = new RaffleStrategyRuleWeightResponseDTO();
                 // 转换对象
                 List<RaffleStrategyRuleWeightResponseDTO.StrategyAward> strategyAwards = new ArrayList<>();
                 List<RuleWeightVO.Award> awardList = ruleWeightVO.getAwardList();
-                for (RuleWeightVO.Award award : awardList){
+                for (RuleWeightVO.Award award : awardList) {
                     RaffleStrategyRuleWeightResponseDTO.StrategyAward strategyAward = new RaffleStrategyRuleWeightResponseDTO.StrategyAward();
                     strategyAward.setAwardId(award.getAwardId());
                     strategyAward.setAwardTitle(award.getAwardTitle());

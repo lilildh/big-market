@@ -2,7 +2,6 @@ package cn.bugstack.trigger.listener;
 
 import cn.bugstack.domain.award.event.SendAwardMessageEvent;
 import cn.bugstack.domain.award.model.entity.DistributeAwardEntity;
-import cn.bugstack.domain.award.model.entity.UserAwardRecordEntity;
 import cn.bugstack.domain.award.service.IAwardService;
 import cn.bugstack.types.event.BaseEvent;
 import com.alibaba.fastjson.JSON;
